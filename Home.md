@@ -1,1 +1,1 @@
-Welcome to the KSYMediaEditorKit_Android wiki!
+* [状态和错误回调](https://github.com/ksvc/KSYMediaEditorKit_Android/wiki/Info&Error_Listener)
