@@ -7,4 +7,4 @@
 
 ## Debug指导
 
-# 在线API文档
+# [[API接口速查|https://github.com/ksvc/KSYMediaEditorKit_Android/blob/master/docs/javadoc/reference/packages.html]]
