@@ -4,8 +4,13 @@
 ### 1.1 通用
 * [[状态和错误回调|https://github.com/ksvc/KSYMediaEditorKit_Android/wiki/Info&Error_Listener]]
 * [[音频控制|https://github.com/ksvc/KSYMediaEditorKit_Android/wiki/audio_config]]
+* [[滤镜|https://github.com/ksvc/KSYStreamer_Android/wiki/style_filter]]
+* [[美颜|https://github.com/ksvc/KSYStreamer_Android/wiki/Video_Filter_Inner]]
+* [[自定义滤镜|https://github.com/ksvc/KSYStreamer_Android/wiki/Video_Filter]]
 ### 1.2 录制
 * [[断点拍摄|https://github.com/ksvc/KSYMediaEditorKit_Android/wiki/clip_record]]
+* [[水印|https://github.com/ksvc/KSYStreamer_Android/wiki/WaterMark]]  
+* [[前置摄像头镜像|https://github.com/ksvc/KSYStreamer_Android/wiki/front_camera_mirror]]  
 ### 1.3 编辑
 * [[时长裁剪|https://github.com/ksvc/KSYMediaEditorKit_Android/wiki/video_range]]
 ### 1.4 合成
