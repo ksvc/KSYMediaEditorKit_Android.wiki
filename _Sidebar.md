@@ -3,6 +3,7 @@
 ## 1. 基本功能说明
 ### 1.1 通用
 * [[状态和错误回调|https://github.com/ksvc/KSYMediaEditorKit_Android/wiki/Info&Error_Listener]]
+* [[音频控制|https://github.com/ksvc/KSYMediaEditorKit_Android/wiki/audio_config]]
 ### 1.2 录制
 * [[断点拍摄|https://github.com/ksvc/KSYMediaEditorKit_Android/wiki/clip_record]]
 ### 1.3 编辑
