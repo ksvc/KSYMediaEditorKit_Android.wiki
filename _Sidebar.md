@@ -13,7 +13,7 @@
 * [[前置摄像头镜像|https://github.com/ksvc/KSYStreamer_Android/wiki/front_camera_mirror]]  
 ### 1.3 编辑
 * [[时长裁剪|https://github.com/ksvc/KSYMediaEditorKit_Android/wiki/video_range]]
-* [[静态裁剪|https://github.com/ksvc/KSYMediaEditorKit_Android/wiki/static_sticker]]
+* [[静态贴纸|https://github.com/ksvc/KSYMediaEditorKit_Android/wiki/static_sticker]]
 ### 1.4 合成
 ### 1.5 上传
 ### 1.6 播放
