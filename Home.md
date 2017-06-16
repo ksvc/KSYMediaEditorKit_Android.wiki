@@ -5,7 +5,7 @@ App通过直接集成libksyssv.jar来使用短视频功能，但要完全使用S
 - 金山云Android融合库SDK，Demo中app/libs目录下面包含了融合库的jar和so，详细介绍参考[融合库SDK](https://github.com/ksvc/KSYLive_Android)    
 > 当前版本暂时不支持使用jcenter来依赖融合库
 
-- KS3上传SDK，Demo中app/libs目录下面的ks3-android-sdk_1.4.1.jar即为ks3的jar，详细参考[KS3Client](https://docs.ksyun.com/read/latest/65/_book/sdk/android.html)
+- KS3上传SDK，Demo中app/libs目录下面的ks3-android-sdk_1.4.1.jar即为KS3(金山云存储服务)的jar，详细参考[KS3Client](https://docs.ksyun.com/read/latest/65/_book/sdk/android.html)
 - volley及org.apache.http.Header依赖，推荐使用gradle方式依赖
 ``` gradle
 dependencies {
