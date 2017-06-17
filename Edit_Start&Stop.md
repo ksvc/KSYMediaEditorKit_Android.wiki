@@ -21,20 +21,20 @@
 > 合成开始回调[ShortVideoConstants.SHORTVIDEO_COMPOSE_START](https://ksvc.github.io/KSYMediaEditorKit_Android/docs/reference/com/ksyun/media/shortvideo/utils/ShortVideoConstants.html#SHORTVIDEO_COMPOSE_START)  
 
 ## 4. 恢复编辑   
-接口：[resumeEditPreview](https://ksvc.github.io/KSYMediaEditorKit_Android/docs/reference/com/ksyun/media/shortvideo/kit/KSYEditKit.html#resumeEditPreview()))  
+接口：[resumeEditPreview](https://ksvc.github.io/KSYMediaEditorKit_Android/docs/reference/com/ksyun/media/shortvideo/kit/KSYEditKit.html#resumeEditPreview())  
 调用时机：若您在合成开始时调用了暂停编辑，需要在合成结束关闭合成进度后，调用该接口   
 > 合成结束回调[ShortVideoConstants.SHORTVIDEO_COMPOSE_FINISHED](https://ksvc.github.io/KSYMediaEditorKit_Android/docs/reference/com/ksyun/media/shortvideo/utils/ShortVideoConstants.html#SHORTVIDEO_COMPOSE_FINISHED)   
 
 ## 5. 暂停编辑预览   
-接口：[onPause](https://ksvc.github.io/KSYMediaEditorKit_Android/docs/reference/com/ksyun/media/shortvideo/kit/KSYEditKit.html#onPause()))  
+接口：[onPause](https://ksvc.github.io/KSYMediaEditorKit_Android/docs/reference/com/ksyun/media/shortvideo/kit/KSYEditKit.html#onPause())  
 调用时机：编辑窗口的onPause生命周期中需要调用     
 
 ## 6. 恢复编辑预览   
-接口：[onResume](https://ksvc.github.io/KSYMediaEditorKit_Android/docs/reference/com/ksyun/media/shortvideo/kit/KSYEditKit.html#onResume()))  
+接口：[onResume](https://ksvc.github.io/KSYMediaEditorKit_Android/docs/reference/com/ksyun/media/shortvideo/kit/KSYEditKit.html#onResume())  
 调用时机：编辑窗口的onResume生命周期中需要调用     
 
 ## 6. 销毁编辑资源  
-接口：[release](https://ksvc.github.io/KSYMediaEditorKit_Android/docs/reference/com/ksyun/media/shortvideo/kit/KSYEditKit.html#release()))  
+接口：[release](https://ksvc.github.io/KSYMediaEditorKit_Android/docs/reference/com/ksyun/media/shortvideo/kit/KSYEditKit.html#release())  
 调用时机：编辑窗口的onDestroy生命周期中需要调用，或者需要销毁编辑资源时      
 
 
