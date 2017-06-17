@@ -15,6 +15,7 @@
 * [[水印|https://github.com/ksvc/KSYStreamer_Android/wiki/WaterMark]]  
 * [[前置摄像头镜像|https://github.com/ksvc/KSYStreamer_Android/wiki/front_camera_mirror]]  
 ### 1.3 编辑
+* [[初始化参数配置|https://github.com/ksvc/KSYMediaEditorKit_Android/wiki/Edit_Confi_Params]]
 * [[时长裁剪|https://github.com/ksvc/KSYMediaEditorKit_Android/wiki/video_range]]
 * [[静态贴纸|https://github.com/ksvc/KSYMediaEditorKit_Android/wiki/static_sticker]]
 ### 1.4 合成
