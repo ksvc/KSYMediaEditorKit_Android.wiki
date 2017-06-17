@@ -38,7 +38,7 @@ dependencies {
 * [x] 录制预览显示：调用KSYRecordKit的startCameraPreview启动录制预览显示，参考RecordActiviyt的startCameraPreviewWithPermCheck()
 * [x] 录制开始：调用KSYRecordKit的startRecord(string)开始了录制，参考RecordAcitvity的startRecord()函数
 * [x] 录制结束：调用KSYRecordKit的stopRecord()停止录制，参考RecordAcitvity的stopRecord()函数  
->SDK内部当前没有控制录制时长，建议在3s～5分钟之间，Demo中控制的最短为5s 
+>SDK内部当前没有限制录制时长，建议在3秒～5分钟之间，Demo中最短为5s 
 
 文件导入，Demo中提供了文件导入的示例代码，参考FileImportActivity（此部分不涉及与SDK交互）
 - 流程说明：参考1.6.2 中模块`2:短视频录制和导入` 
