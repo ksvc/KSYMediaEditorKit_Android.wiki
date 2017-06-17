@@ -1,4 +1,5 @@
-SDK提供的初始化参数设置方式为：  KSYRecordKit类的setXXX接口 
+SDK提供[KSYRecordKit](https://ksvc.github.io/KSYMediaEditorKit_Android/docs/reference/com/ksyun/media/shortvideo/kit/KSYRecordKit.html)来提供录制的相关功能  
+初始化参数设置方式为：  KSYRecordKit类的setXXX接口 
 
 ***
 
