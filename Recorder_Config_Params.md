@@ -17,7 +17,7 @@ SDK提供[KSYRecordKit](https://ksvc.github.io/KSYMediaEditorKit_Android/docs/re
 录制的本地文件路径  
 例如：/sdcard/ksy_sv_rec_test/test.mp4 
 
-设置接口:[startRecord] (https://ksvc.github.io/KSYMediaEditorKit_Android/docs/reference/com/ksyun/media/shortvideo/kit/KSYRecordKit.html#startRecord(java.lang.String))，在录制开始时直接设置即可  
+设置接口:[startRecord](https://ksvc.github.io/KSYMediaEditorKit_Android/docs/reference/com/ksyun/media/shortvideo/kit/KSYRecordKit.html#startRecord(java.lang.String))，在录制开始时直接设置即可  
 
 ### 编码类型
 #### 支持以下三种编码模式：  
