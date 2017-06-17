@@ -9,7 +9,8 @@
 * [[美颜|https://github.com/ksvc/KSYStreamer_Android/wiki/Video_Filter_Inner]]
 * [[自定义滤镜|https://github.com/ksvc/KSYStreamer_Android/wiki/Video_Filter]]
 * [[包容量|SDKSize]]
-### 1.2 录制
+### 1.2 录制  
+* [[初始化&参数配置|https://github.com/ksvc/KSYMediaEditorKit_Android/wiki/clip_record]]
 * [[断点拍摄|https://github.com/ksvc/KSYMediaEditorKit_Android/wiki/clip_record]]
 * [[水印|https://github.com/ksvc/KSYStreamer_Android/wiki/WaterMark]]  
 * [[前置摄像头镜像|https://github.com/ksvc/KSYStreamer_Android/wiki/front_camera_mirror]]  
