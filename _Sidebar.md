@@ -21,6 +21,7 @@
 * [[静态贴纸|https://github.com/ksvc/KSYMediaEditorKit_Android/wiki/static_sticker]]
 ### 1.4 合成
 * [[合成参数设置|https://github.com/ksvc/KSYMediaEditorKit_Android/wiki/compose]]
+* [[开始停止合成|https://github.com/ksvc/KSYMediaEditorKit_Android/wiki/start_and_stop_compose]]
 ### 1.5 上传
 ### 1.6 播放
 
