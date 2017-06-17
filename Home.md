@@ -1,13 +1,13 @@
 # 金山云短视频编辑SDK主页
 ## 1. 集成说明 
-- 短视频相关jar(必须)   
+- 短视频相关jar(必选)   
 > [libksyssv.jar](https://github.com/ksvc/KSYMediaEditorKit_Android/blob/master/libs/libsv/libksysv.jar)  
 > [isoparse](https://github.com/ksvc/KSYMediaEditorKit_Android/blob/master/libs/libsv/isoparser-1.1.22.jar)  
  
-- 金山云[Android融合库](https://github.com/ksvc/KSYLive_Android)SDK(必须,当前版本暂时不支持使用jcenter来依赖融合库)
+- 金山云[Android融合库](https://github.com/ksvc/KSYLive_Android)SDK(必选,当前版本暂时不支持使用jcenter来依赖融合库)
 > [libksylive](https://github.com/ksvc/KSYMediaEditorKit_Android/tree/master/libs/libsv/liblive)  
 
-- [KS3](https://docs.ksyun.com/read/latest/65/_book/sdk/android.html)上传SDK(不必须)  
+- [KS3](https://docs.ksyun.com/read/latest/65/_book/sdk/android.html)上传SDK(可选)  
 > [KS3Client](https://github.com/ksvc/KSYMediaEditorKit_Android/tree/master/libs/libks3)  
 > volley及org.apache.http.Header依赖，推荐使用gradle方式依赖  
 
@@ -17,7 +17,7 @@ dependencies {
     compile 'org.apache.httpcomponents:httpcore:4.4.2'
 }
 ```
-- 动态贴纸相关库(不必须)  
+- 动态贴纸相关库(可选)  
 > [faceunity_jar](https://github.com/ksvc/KSYMediaEditorKit_Android/blob/master/demo/app/libs/nama.jar)
 > [faceunity_so](https://github.com/ksvc/KSYMediaEditorKit_Android/blob/master/demo/app/libs/arm64-v8a/libnama.so)  
 
