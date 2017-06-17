@@ -1,4 +1,5 @@
-SDK提供的初始化参数设置方式为：  KSYEditKit类的setXXX接口  
+SDK提供[KSYEditKit](https://ksvc.github.io/KSYMediaEditorKit_Android/docs/reference/com/ksyun/media/shortvideo/kit/KSYEditKit.html)来实现编辑的相关功能  
+初始化参数设置方式为：  KSYEditKit类的setXXX接口  
 
 ***
 
@@ -27,6 +28,5 @@ SDK提供的初始化参数设置方式为：  KSYEditKit类的setXXX接口
 参考Demo中onBgmMusicClick函数;
 * 水印切换（只支持图片水印）：  
 参考demo中onWaterMarkLogoClick函数；  
-
 
 
