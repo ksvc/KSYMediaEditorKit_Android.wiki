@@ -33,7 +33,7 @@ dependencies {
 鉴权需要向AppServer获取鉴权信息，并通过SDK的AuthInfoManager的checkAuth接口来完成。
 - 示例代码：参考ShortVideoActivity的onAuthClick函数
 - 流程说明：参考1.6.2中模块`1:SDK鉴权` 
-- wiki:(TODO) 
+- wiki:[SDK鉴权](https://github.com/ksvc/KSYMediaEditorKit_Android/wiki/SDKAuth) 
 > 鉴权在合成前必须完成，否则影响合成
 
 #### 4.1.2 录制
