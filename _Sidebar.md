@@ -18,6 +18,7 @@
 * [[时长裁剪|https://github.com/ksvc/KSYMediaEditorKit_Android/wiki/video_range]]
 * [[静态贴纸|https://github.com/ksvc/KSYMediaEditorKit_Android/wiki/static_sticker]]
 ### 1.4 合成
+* [[合成参数设置|https://github.com/ksvc/KSYMediaEditorKit_Android/wiki/compose]]
 ### 1.5 上传
 ### 1.6 播放
 
