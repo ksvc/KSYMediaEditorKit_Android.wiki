@@ -69,7 +69,7 @@ APP尽量提前获取SDK鉴权串，以下两个时节可以向自己的APP Serv
 ```
 * 从data中提取出Authorization、x-amz-date，分别赋值给ak和amzDate
 * 将ak/amzDate 通过[setAuthInfo][setAuthInfo]初始化到[AuthInfoManager][AuthInfoManager]中  
-* 
+* 通过[checkAuth][checkAuth]向KSYServer请求鉴权
 
 ```
      ......
@@ -99,3 +99,4 @@ APP尽量提前获取SDK鉴权串，以下两个时节可以向自己的APP Serv
 [KSYMediaEditorKit]:https://github.com/ksvc/KSYMediaEditorKit_Android
 [AuthInfoManager]:https://ksvc.github.io/KSYMediaEditorKit_Android/docs/reference/com/ksyun/media/shortvideo/utils/AuthInfoManager.html
 [setAuthInfo]:https://ksvc.github.io/KSYMediaEditorKit_Android/docs/reference/com/ksyun/media/shortvideo/utils/AuthInfoManager.html#setAuthInfo(Context,%20java.lang.String,%20java.lang.String)
+[checkAuth]:https://ksvc.github.io/KSYMediaEditorKit_Android/docs/reference/com/ksyun/media/shortvideo/utils/AuthInfoManager.html#checkAuth()
