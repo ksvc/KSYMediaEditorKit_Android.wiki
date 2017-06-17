@@ -2,6 +2,7 @@
 
 ## 1. 基本功能说明
 ### 1.1 通用
+* [[SDK鉴权|https://github.com/ksvc/KSYMediaEditorKit_Android/wiki/SDKAuth]]
 * [[状态和错误回调|https://github.com/ksvc/KSYMediaEditorKit_Android/wiki/Info&Error_Listener]]
 * [[音频控制|https://github.com/ksvc/KSYMediaEditorKit_Android/wiki/audio_config]]
 * [[滤镜|https://github.com/ksvc/KSYStreamer_Android/wiki/style_filter]]
