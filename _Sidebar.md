@@ -32,3 +32,5 @@
 ## 3. DEBUG指导
 
 ## 4. [[API接口速查|https://ksvc.github.io/KSYMediaEditorKit_Android/docs/reference/packages.html]]
+## 5. [联系我们](http://www.ksyun.com)
+[![金山云计算](https://raw.githubusercontent.com/wiki/ksvc/KSYLive_iOS/images/qqgroup.jpg)](http://www.ksyun.com)
