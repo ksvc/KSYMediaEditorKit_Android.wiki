@@ -7,7 +7,7 @@
 - 金山云[Android融合库](https://github.com/ksvc/KSYLive_Android)SDK(必选,当前版本暂时不支持使用jcenter来依赖融合库)
 > [libksylive](https://github.com/ksvc/KSYMediaEditorKit_Android/tree/master/libs/libsv/liblive)  
 
-- [KS3](https://docs.ksyun.com/read/latest/65/_book/sdk/android.html)上传SDK(可选)  
+- [KS3](https://docs.ksyun.com/read/latest/65/_book/sdk/android.html)上传SDK(必须，可以不用ks3的功能，但是SDK内部集成了ks3的上传逻辑，所以jar必须依赖)  
 > [KS3Client](https://github.com/ksvc/KSYMediaEditorKit_Android/tree/master/libs/libks3)  
 > volley及org.apache.http.Header依赖，推荐使用gradle方式依赖  
 
