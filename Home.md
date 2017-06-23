@@ -8,7 +8,7 @@
 > [libksylive](https://github.com/ksvc/KSYMediaEditorKit_Android/tree/master/libs/libsv/liblive)  
 
 - [KS3](https://docs.ksyun.com/read/latest/65/_book/sdk/android.html)上传SDK(必须，可以不用ks3的功能，但是SDK内部集成了ks3的上传逻辑，所以必须依赖ks3关联jar)  
-> 通过jcenter方式依赖ks3的关联jar 
+> 通过jcenter方式依赖ks3的关联jar    
 > volley及org.apache.http.Header依赖（同步获取ks3的token时使用） 
 
 ``` gradle
