@@ -20,8 +20,8 @@
 * [[视频裁剪|https://github.com/ksvc/KSYMediaEditorKit_Android/wiki/video_range]]
 * [[静态贴纸|https://github.com/ksvc/KSYMediaEditorKit_Android/wiki/static_sticker]]
 * [[静态字幕|https://github.com/ksvc/KSYMediaEditorKit_Android/wiki/TextSticker]]  
-* [[变速|https://github.com/ksvc/KSYMediaEditorKit_Android/wiki/TextSticker]]  
-* [[音频裁剪|https://github.com/ksvc/KSYMediaEditorKit_Android/wiki/TextSticker]]  
+* [[变速|https://github.com/ksvc/KSYMediaEditorKit_Android/wiki/speed_change]]  
+* [[音频裁剪|https://github.com/ksvc/KSYMediaEditorKit_Android/wiki/audio_range]]  
 ### 1.4 合成
 * [[合成参数设置|https://github.com/ksvc/KSYMediaEditorKit_Android/wiki/compose]]
 * [[开始停止合成|https://github.com/ksvc/KSYMediaEditorKit_Android/wiki/start_and_stop_compose]]
