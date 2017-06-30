@@ -17,9 +17,11 @@
 ### 1.3 编辑
 * [[初始化参数配置|https://github.com/ksvc/KSYMediaEditorKit_Android/wiki/Edit_Confi_Params]]  
 * [[编辑开始停止|https://github.com/ksvc/KSYMediaEditorKit_Android/wiki/Edit_Start&Stop]] 
-* [[时长裁剪|https://github.com/ksvc/KSYMediaEditorKit_Android/wiki/video_range]]
+* [[视频裁剪|https://github.com/ksvc/KSYMediaEditorKit_Android/wiki/video_range]]
 * [[静态贴纸|https://github.com/ksvc/KSYMediaEditorKit_Android/wiki/static_sticker]]
-* [[静态字幕|https://github.com/ksvc/KSYMediaEditorKit_Android/wiki/TextSticker]]
+* [[静态字幕|https://github.com/ksvc/KSYMediaEditorKit_Android/wiki/TextSticker]]  
+* [[变速|https://github.com/ksvc/KSYMediaEditorKit_Android/wiki/TextSticker]]  
+* [[音频裁剪|https://github.com/ksvc/KSYMediaEditorKit_Android/wiki/TextSticker]]  
 ### 1.4 合成
 * [[合成参数设置|https://github.com/ksvc/KSYMediaEditorKit_Android/wiki/compose]]
 * [[开始停止合成|https://github.com/ksvc/KSYMediaEditorKit_Android/wiki/start_and_stop_compose]]
