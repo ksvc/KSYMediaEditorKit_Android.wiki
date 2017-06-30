@@ -9,7 +9,7 @@
 * `KSYEditKit.getMaxSpeed()`: 获取支持的最大变速值(2.0)  
 * `KSYEditKit.getNormalSpeed()`: 获取正常播放速度（即不变速，值为1.0） 
 * `KSYEditKit.getMinSpeed()`: 获取支持的最小变速值(0.5)  
-* KSYEditKit.updateSpeed(boolean plus): 为true,当前变速值加0.1，反之减0.1,超过变速范围不处理  
+* `KSYEditKit.updateSpeed(boolean plus)`: 为true,当前变速值加0.1，反之减0.1,超过变速范围不处理  
 
 ### 示例代码 
 ``` java
