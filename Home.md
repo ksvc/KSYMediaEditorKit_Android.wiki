@@ -14,13 +14,13 @@
 ``` gradle
 dependencies {
     compile 'com.android.volley:volley:1.0.0'
-    compile 'org.apache.httpcomponents:httpcore:4.4.2' 
     compile 'com.ksyun.ks3:ks3androidsdk:1.4.1'
 }
 ```
 - 动态贴纸相关库(可选)  
 > [faceunity_jar](https://github.com/ksvc/KSYMediaEditorKit_Android/blob/master/demo/app/libs/nama.jar)
-> [faceunity_so](https://github.com/ksvc/KSYMediaEditorKit_Android/blob/master/demo/app/libs/arm64-v8a/libnama.so)  
+> [faceunity_so](https://github.com/ksvc/KSYMediaEditorKit_Android/blob/master/demo/app/libs/arm64-v8a/libnama.so)   
+demo中只集成了部分faceunity的贴纸，并且是临时鉴权，详细集成请移步[魔方](https://docs.ksyun.com/read/latest/142/_book/index.html)
 
 ## 2. 架构说明
 <img src="https://raw.githubusercontent.com/wiki/ksvc/KSYMediaEditorKit_Android/images/shortVideo.png" width = "708" height = "499.5" alt="图片名称" align=center />
@@ -33,7 +33,7 @@ dependencies {
 #### 4.1.1 SDK鉴权
 鉴权需要向AppServer获取鉴权信息，并通过SDK的AuthInfoManager的checkAuth接口来完成。
 - 示例代码：参考ShortVideoActivity的onAuthClick函数
-- 流程说明：参考1.6.2中模块`1:SDK鉴权` 
+- 流程说明：参考4.2中模块`1:SDK鉴权` 
 - wiki:[SDK鉴权](https://github.com/ksvc/KSYMediaEditorKit_Android/wiki/SDKAuth) 
 > 鉴权在合成前必须完成，否则影响合成
 
@@ -48,7 +48,7 @@ dependencies {
 >SDK内部当前没有限制录制时长，建议在3秒～5分钟之间，Demo中最短为5s 
 
 文件导入，Demo中提供了文件导入的示例代码，参考FileImportActivity（此部分不涉及与SDK交互）
-- 流程说明：参考1.6.2 中模块`2:短视频录制和导入` 
+- 流程说明：参考4.2 中模块`2:短视频录制和导入` 
 
 #### 4.1.3 编辑
 
@@ -58,7 +58,7 @@ dependencies {
 >只提供mp4、3gpp、mov三种文件的编辑，该函数会对文件格式进行check，不符合会抛出IllegalArgumentException异常
 * [x] 添加滤镜：只提供GPU滤镜的添加，参考EditAcitvity中initBeautyUI()函数，与推流库的滤镜设置方式基本相同，参考[内置美颜](https://github.com/ksvc/KSYStreamer_Android/wiki/Video_Filter_Inner)和[自定义GPU滤镜](https://github.com/ksvc/KSYStreamer_Android/wiki/Video_Filter)
 * [x] 添加水印：参考EditActivity中onWaterMarkLogoClick()函数，只提供图片水印的添加，与推流库的图片水印基本相同，参考[水印](https://github.com/ksvc/KSYStreamer_Android/wiki/WaterMark)
-- 流程说明：参考1.6.2 中模块`3:短视频预览编辑合成`中的1～3步骤
+- 流程说明：参考4.2 中模块`3:短视频预览编辑合成`中的1～3步骤
 
 #### 4.1.4 合成
 编辑结束，开始文件合成
@@ -67,7 +67,7 @@ dependencies {
 * [x] 开始合成：调用KSYEditKit的函数startCompose(string)来开始合成，参考EditActivity的onNextClick(函数)，合成过程的信息通过OnInfoListener和OnErrorListener来提供，消息通知参考mOnErrorListener和mOnInfoListener，具体说明，请移步[状态和错误回调](https://github.com/ksvc/KSYMediaEditorKit_Android/wiki/Info&Error_Listener)
 >startCompose中会触发SDK鉴权检查，鉴权失败返回SHORTVIDEO_ERROR_SDK_AUTHFAILED消息，合成无法继续  
 >调用KSYEditKit的getProgress()可以获取到合成进度，App需要自己启动Time来更新进度显示，参考ComposeAlertDialog中的composeStarted()函数
-- 流程说明：参考1.6.2 中模块`3:短视频预览编辑合成`中的4～8步骤 
+- 流程说明：参考4.2 中模块`3:短视频预览编辑合成`中的4～8步骤 
 
 #### 4.1.5 上传
 
@@ -76,7 +76,7 @@ dependencies {
 * [x] 触发上传：接收到回调合成结束SHORTVIDEO_COMPOSE_FINISHED后，在回调接口中返回上传信息KS3ClientWrap.KS3UploadInfo，即可触发上传，参考mOnInfoListener中相关处理  
 * [x] 上传鉴权：接收到回调SHORTVIDEO_GET_KS3AUTH后，需要向AppServer请求KS3鉴权Token，Token获取代码参考KS3TokenTask，在回调中返回Token信息，KS3Client会检查token是否正确，正确继续开始文件上传，错误，文件上传失败，文件上传回调参考EditAcitvity中，mPutObjectResponseHandler  
 > 通过PutObjectResponseHandler的回调onTaskProgress(double progress)可以获取到上传进度
-- 流程说明：参考1.6.2 中模块`4:短视频上传` 
+- 流程说明：参考4.2 中模块`4:短视频上传` 
 
 #### 4.1.6 播放
 
@@ -85,7 +85,7 @@ dependencies {
 * [x] 获取文件地址：当接收到PutObjectResponseHandler的回调onTaskSuccess后，说明上传成功，可以开始获取上传后的文件播放地址，Demo中提供HttpRequestTask类来示例http请求，地址获取参考ComposeAlertDialog中的uploadFinished()函数  
 * [x] 开始预览播放：文件获取成功后，可以使用播放器对其进行播放，Demo中示例参考ComposeAlertDialog中的startPreview() 
 >此部分不涉及与SDK交互  
-- 流程说明：参考1.6.2 中模块`5:上传后文件预览播放` 
+- 流程说明：参考4.2 中模块`5:上传后文件预览播放` 
 
 
 ### 4.2 模块及流程图
