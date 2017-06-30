@@ -7,8 +7,8 @@
 * AudioSeekLayout 为BGM裁剪UI示例，欢迎参考
 
 ### 接口使用说明  
-* KSYEditKit.setBGMRanges(long startTime, long endTime): startTime为开始时间，endTime是结束时间    
-* KSYEditKit.seekBGM(long position): seek背景音乐播放位置    
+* `KSYEditKit.setBGMRanges(long startTime, long endTime)`: startTime为开始时间，endTime是结束时间    
+* `KSYEditKit.seekBGM(long position)`: seek背景音乐播放位置    
 
 ### 示例代码  
 ``` java
