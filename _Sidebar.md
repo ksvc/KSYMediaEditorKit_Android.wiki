@@ -9,6 +9,8 @@
 * [[美颜|https://github.com/ksvc/KSYStreamer_Android/wiki/Video_Filter_Inner]]
 * [[自定义滤镜|https://github.com/ksvc/KSYStreamer_Android/wiki/Video_Filter]]
 * [[包容量|SDKSize]]
+* [[变声变调|https://github.com/ksvc/KSYStreamer_Android/wiki/Audio_Filter]]
+
 ### 1.2 录制  
 * [[初始化参数配置|https://github.com/ksvc/KSYMediaEditorKit_Android/wiki/Recorder_Config_Params]]
 * [[断点拍摄|https://github.com/ksvc/KSYMediaEditorKit_Android/wiki/clip_record]]
@@ -22,6 +24,8 @@
 * [[静态字幕|https://github.com/ksvc/KSYMediaEditorKit_Android/wiki/TextSticker]]  
 * [[变速|https://github.com/ksvc/KSYMediaEditorKit_Android/wiki/speed_change]]  
 * [[音频裁剪|https://github.com/ksvc/KSYMediaEditorKit_Android/wiki/audio_range]]  
+* [[水印|https://github.com/ksvc/KSYMediaEditorKit_Android/wiki/edit_watermark]]  
+
 ### 1.4 合成
 * [[合成参数设置|https://github.com/ksvc/KSYMediaEditorKit_Android/wiki/compose]]
 * [[开始停止合成|https://github.com/ksvc/KSYMediaEditorKit_Android/wiki/start_and_stop_compose]]
