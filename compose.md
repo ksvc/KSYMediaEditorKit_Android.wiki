@@ -1,10 +1,10 @@
 编辑阶段只提供预览，生成实际的视频文件是在合成阶段。合成阶段可以设置音频的编码参数等。
 
-* [合成目标文件路径](#合成目标文件路径)  
-* [合成视频码率](#视频码率)  
-* [合成音频码率](#音频码率)  
-* [合成视频分辨率](#视频分辨率)
-* [合成视频编码模式](#视频编码模式)
+* [目标文件路径](#合成目标文件路径)  
+* [视频码率](#视频码率)  
+* [音频码率](#音频码率)  
+* [视频分辨率](#视频分辨率)
+* [视频编码模式](#视频编码模式)
 * [合成视频编码profile](#视频编码profile)
 * [合成音频编码profile](#音频编码profile)
 * [合成视频帧率](#视频帧率)
@@ -15,5 +15,14 @@
 例如：/sdcard/ksy_sv_compose_test/compose.mp4 
 
 ### 视频码率  
+* 设置视频码率：[setVideoKBitrate(int kbps)]或者[setVideoBitrate(int bps)]
 
 ### 音频码率 
+设置接口：[setAudioKBitrate(int kbps)]或者[setAudioBitrate(int bps)]
+
+### 视频分辨率
+* 自定义分辨率设置：[setTargetResolution (int width, int height)]
+
+### 视频编码模式
+
+
