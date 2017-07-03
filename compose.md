@@ -30,18 +30,14 @@
 * AVConst.CODEC_ID_GIF 使用Gif编码
 
 ### 视频编码profile  
-* 可通过 [setVideoEncodeProfile(int profile)]设置。可取值有：
-* ENCODE_PROFILE_LOW_POWER
-+
-低功耗档次:: cpu资源消耗较低, 视频质量差一些
-+
-* ENCODE_PROFILE_BALANCE
-+
-均衡档次:: cpu消耗与视频质量较为均衡
-+
-* ENCODE_PROFILE_HIGH_PERFORMANCE
-+
-高性能档次:: cpu资源占用较高，画面质量最佳
+* 可通过 [setVideoEncodeProfile(int profile)]设置。可取值有：  
+
+|常量索引|名称|效果|
+|:----:|:------:|:------:|
+|ENCODE_PROFILE_LOW_POWER|低功耗档次|cpu资源消耗较低, 视频质量差一些|
+|ENCODE_PROFILE_BALANCE|均衡档次|cpu消耗与视频质量较为均衡|
+|ENCODE_PROFILE_HIGH_PERFORMANCE|高性能档次|cpu资源占用较高，画面质量最佳|
+
 
 NOTE: 编码档次可以根据手机实际配置进行选择，低端手机可以选择低功耗模式，高端手机可以选择高性能模式。
 
