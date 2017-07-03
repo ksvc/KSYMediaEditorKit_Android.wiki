@@ -6,7 +6,7 @@ SDK提供[KSYRecordKit](https://ksvc.github.io/KSYMediaEditorKit_Android/docs/re
 # 1. 录制前必须设置的参数：  
 * [录制文件路径](#录制路径)  
 * [编码类型](#编码类型)，默认[ENCODE_METHOD_SOFTWAR](http://ksvc.github.io/KSYStreamer_Android/docs/reference/com/ksyun/media/streamer/kit/StreamerConstants.html#ENCODE_METHOD_SOFTWARE)（软编模式） 
-* [视频编码模式](#视频编码模式)，默认[AVConst.CODEC_ID_AVC](http://ksvc.github.io/KSYStreamer_Android/docs/reference/com/ksyun/media/streamer/framework/AVConst.html#CODEC_ID_AVC)
+* [视频编码格式](#视频编码格式)，默认[AVConst.CODEC_ID_AVC](http://ksvc.github.io/KSYStreamer_Android/docs/reference/com/ksyun/media/streamer/framework/AVConst.html#CODEC_ID_AVC)
 * [预览分辨率](#预览分辨率)，默认[VIDEO_RESOLUTION_360P](http://ksvc.github.io/KSYStreamer_Android/docs/reference/com/ksyun/media/streamer/kit/StreamerConstants.html#VIDEO_RESOLUTION_360P)
 * [录制分辨率](#录制分辨率)，默认[VIDEO_RESOLUTION_360P](http://ksvc.github.io/KSYStreamer_Android/docs/reference/com/ksyun/media/streamer/kit/StreamerConstants.html#VIDEO_RESOLUTION_360P)
 * [最大关键帧间隔](#最大关键帧间隔)，默认值3.0
@@ -35,7 +35,7 @@ SDK提供[KSYRecordKit](https://ksvc.github.io/KSYMediaEditorKit_Android/docs/re
 
 设置接口：[setEncodeMethod](http://ksvc.github.io/KSYStreamer_Android/docs/reference/com/ksyun/media/streamer/kit/KSYStreamer.html#setEncodeMethod(int))，该接口在录制过程中设置会抛异常IllegalStateException  
 
-### 视频编码模式
+### 视频编码格式
 可通过 [setVideoCodecId(int)](http://ksvc.github.io/KSYStreamer_Android/docs/reference/com/ksyun/media/streamer/kit/KSYStreamer.html#setVideoCodecId(int)) 接口设置。可取值有：
 * AVConst.CODEC_ID_AVC 使用H264编码
 * AVConst.CODEC_ID_HEVC 使用H265编码
