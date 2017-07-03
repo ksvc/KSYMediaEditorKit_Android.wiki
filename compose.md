@@ -11,7 +11,7 @@
 * [音频采样率](#音频采样率)
 
 ### 合成目标文件路径  
-合成的目标文件路径  
+* 设置目标文件路径  
 例如：/sdcard/ksy_sv_compose_test/compose.mp4 或 /sdcard/ksy_sv_compose_test/compose.gif
 
 ### 视频码率  
