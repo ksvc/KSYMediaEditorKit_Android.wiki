@@ -1,6 +1,6 @@
 ## 获取合成成功和失败消息
 ``` java
-    mEditKit.setOnInfoListener(mOnInfoListener);
+    mEditKit.setOnInfoListener(mOnInfoListener);//设置合成状态回调
 
 
     private KSYEditKit.OnInfoListener mOnInfoListener = new KSYEditKit.OnInfoListener() {
