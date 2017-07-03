@@ -5,20 +5,20 @@
 * [音频码率](#音频码率)  
 * [视频分辨率](#视频分辨率)
 * [视频编码模式](#视频编码模式)
-* [合成视频编码profile](#视频编码profile)
-* [合成音频编码profile](#音频编码profile)
+* [视频编码profile](#视频编码profile)
+* [音频编码profile](#音频编码profile)
 * [合成视频帧率](#视频帧率)
-* [合成音频采样率](#音频采样率)
+* [音频采样率](#音频采样率)
 
 ### 合成目标文件路径  
 合成的目标文件路径  
-例如：/sdcard/ksy_sv_compose_test/compose.mp4 
+例如：/sdcard/ksy_sv_compose_test/compose.mp4 或 /sdcard/ksy_sv_compose_test/compose.gif
 
 ### 视频码率  
 * 设置视频码率：[setVideoKBitrate(int kbps)]或者[setVideoBitrate(int bps)]
 
 ### 音频码率 
-设置接口：[setAudioKBitrate(int kbps)]或者[setAudioBitrate(int bps)]
+* 设置音频频码率：[setAudioKBitrate(int kbps)]或者[setAudioBitrate(int bps)]
 
 ### 视频分辨率
 * 自定义分辨率设置：[setTargetResolution (int width, int height)]
