@@ -19,7 +19,7 @@ void stopRecord()
 ``` 
 3. 停止断点拍摄  
 当完成所有拍摄后，调用该接口停止断点拍摄，并触发断点拍摄的视频合成    
-接口为异步，所有断点的视频合成后，会通过MegerFilesFinishedListener通知合成结束
+接口为异步，所有断点的视频合成后，会通过MegerFilesFinishedListener通知合成结束，并返回合成后文件路径
 ```java
  /**
      * 停止断点拍摄
