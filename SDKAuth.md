@@ -1,6 +1,6 @@
 ## SDK鉴权
 ### 1. 成为开发者
-开发者使用[KSYMediaEditorKit][KSYMediaEditorKit]需要具备金山云开发者角色，请在[金山云官网][ksyun]开通帐号，获取开发者角色的ak/sk信息。
+开发者使用[KSYMediaEditorKit][KSYMediaEditorKit]需要在金山云注册成为开发者，请在[金山云官网][ksyun]开通帐号，获取开发者角色的ak/sk信息。
 
 成为[金山云][ksyun]的开发者，并不需要付费。
 
@@ -22,9 +22,9 @@ APP尽量提前获取SDK鉴权串，以下两个时节可以向自己的APP Serv
 >Android包名获取：getApplicationContext().getPackageName();
 
 当前[金山云][ksyun]提供了三个语言版本的服务器代码示例：
-* [java SDK鉴权串产生代码](https://github.com/ksvc/KSYMediaEditorKit_iOS/tree/master/server/java/auth)
-* [python SDK鉴权串产生代码](https://github.com/ksvc/KSYMediaEditorKit_iOS/tree/master/server/python/auth)
-* [php SDK鉴权串产生代码](https://github.com/ksvc/KSYMediaEditorKit_iOS/tree/master/server/php/auth)
+* [Java SDK鉴权串产生代码](https://github.com/ksvc/KSYMediaEditorKit_iOS/tree/master/server/java/auth)
+* [Python SDK鉴权串产生代码](https://github.com/ksvc/KSYMediaEditorKit_iOS/tree/master/server/python/auth)
+* [PHP SDK鉴权串产生代码](https://github.com/ksvc/KSYMediaEditorKit_iOS/tree/master/server/php/auth)
 
 如果需要其他语言版本的代码示例，请开[github issues](https://github.com/ksvc/KSYMediaEditorKit_Android/issues)
 
