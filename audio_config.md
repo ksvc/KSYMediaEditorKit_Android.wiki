@@ -19,7 +19,7 @@ SDK提供丰富的音频控制接口
     public void setOriginAudioVolume(float volume)
 ``` 
 3. 编辑添加/删除背景音乐  
-> demo中编辑的背景音乐默认路径为sdcard/test.mp3，需要往手机上copy一个这样的文件才能看到效果展示
+> demo中编辑的背景音乐默认路径为/sdcard/test.mp3，需要往手机上copy一个这样的文件才能看到效果展示
 ```java
     /**
      * 添加背景音乐
