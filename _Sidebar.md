@@ -5,7 +5,7 @@
 * [[SDK鉴权|https://github.com/ksvc/KSYMediaEditorKit_Android/wiki/SDKAuth]]
 * [[状态和错误回调|https://github.com/ksvc/KSYMediaEditorKit_Android/wiki/Info&Error_Listener]]
 * [[音频编辑|https://github.com/ksvc/KSYMediaEditorKit_Android/wiki/audio_config]]
-* [[滤镜|https://github.com/ksvc/KSYStreamer_Android/wiki/style_filter]]
+* [[滤镜(特效)|https://github.com/ksvc/KSYStreamer_Android/wiki/style_filter]]
 * [[美颜|https://github.com/ksvc/KSYStreamer_Android/wiki/Video_Filter_Inner]]
 * [[自定义滤镜|https://github.com/ksvc/KSYStreamer_Android/wiki/Video_Filter]]
 * [[包容量|SDKSize]]
