@@ -6,3 +6,13 @@
 |本地资源|贴纸|533KB|
 |本地资源|美颜|1.82M|
 |第三方资源|FaceUnity|67.42M|
+
+### 说明
+[KSYMediaEditorKit短视频SDK][KSYMediaEditorKit]内部集成了[直播SDK][ksylive]。[直播SDK][ksylive]提供了录制等底层多媒体处理能力。
+
+这意味着[KSYMediaEditorKit短视频SDK][KSYMediaEditorKit]完整包含了直播功能，并且具备直播、短视频内容的播放。
+
+如果需要使用直播功能，并不需要为**直播推流、播放付出任何apk size代价**。
+
+[KSYMediaEditorKit]:https://github.com/ksvc/KSYMediaEditorKit_Android/
+[ksylive]:https://github.com/ksvc/KSYLive_Android
