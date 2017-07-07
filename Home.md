@@ -2,6 +2,7 @@
 ## 1. 集成说明 
 - 短视频相关jar(必选)   
 > [libksysv.jar](https://github.com/ksvc/KSYMediaEditorKit_Android/blob/master/libs/libsv/libksysv.jar)   
+可通过jcenter依赖：`compile 'com.ksyun.media:libksysv-java:0.8.3'`
  
 - 金山云[Android融合库](https://github.com/ksvc/KSYLive_Android)SDK(必选,当前版本暂时不支持使用jcenter来依赖融合库)
 > [libksylive](https://github.com/ksvc/KSYMediaEditorKit_Android/tree/master/libs/libsv/liblive)  
