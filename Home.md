@@ -16,7 +16,9 @@ dependencies {
     compile 'com.android.volley:volley:1.0.0'
     compile 'com.ksyun.ks3:ks3androidsdk:1.4.1'
 }
-```
+```  
+> [isoparser.jar]   
+谷歌开源框架（必选），可在官网下载源文件
 - 动态贴纸相关库(可选)  
 > [faceunity_jar](https://github.com/ksvc/KSYMediaEditorKit_Android/blob/master/demo/app/libs/nama.jar)
 > [faceunity_so](https://github.com/ksvc/KSYMediaEditorKit_Android/blob/master/demo/app/libs/arm64-v8a/libnama.so)   
