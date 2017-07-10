@@ -2,7 +2,7 @@
 ### 1. 成为开发者
 开发者使用[KSYMediaEditorKit][KSYMediaEditorKit]需要在金山云注册成为开发者，请在[金山云官网][ksyun]开通帐号，获取开发者角色的ak/sk信息。
 
-成为[金山云][ksyun]的开发者，并不需要付费。
+成为[金山云][ksyun]的开发者，并不需要付费。如何获取ak/sk，请见[ak/sk获取说明wiki](https://github.com/ksvc/KSYMediaEditorKit_Android/wiki/aksk)。
 
 >使用[KSYMediaEditorKit短视频编辑SDK][KSYMediaEditorKit]是免费的，可以免费集成至自己的商业产品中。
 
