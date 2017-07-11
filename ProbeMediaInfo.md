@@ -2,7 +2,7 @@
 
 短视频SDK提供ProbeMediaInfoTools工具类，用于获取任意视频的时长、缩略图等信息，比如你可以用该工具类获取录制后视频或者合成后视频的信息  
 
-### 获取缩略图  
+### 1. 获取缩略图  
 ```java
 /**
  * @brief 获取视频的缩略图，可设置缩略图的输出宽高以及所需缩略图的具体时间点
@@ -20,7 +20,7 @@
 public Bitmap getVideoThumbnailAtTime(String url, long seekTime, int width, int height)
 ```  
 
-### 获取视频时长等信息  
+### 2. 获取视频时长等信息  
 可得到该视频的文件封装格式、视频编码格式、视频宽高、音频编码格式、采样率、声道数等信息  
 该接口为异步调用，通过回调ProbeMediaInfoListener来返回视频信息  
 ```java
