@@ -38,9 +38,17 @@ void stopRecord()
      * @return
      */
     boolean deleteRecordFile(String file) 
-```
+```  
+5. 删除所有录制视频
+断点拍摄结束后，视频合成成功后，可以删除所有之前录制的视频  
+```java
+    /**
+     * delete all recorded files
+     */
+    boolean deleteAllFiles() 
+```  
 
-5. 获取最后一段视频  
+6. 获取最后一段视频  
 ```java
      /**
      * 返回当前拍摄的最后一段视频路径
@@ -48,7 +56,7 @@ void stopRecord()
      */
     String getLastRecordedFiles()
 ```
-6. 获取当前拍摄的视频个数  
+7. 获取当前拍摄的视频个数  
 ```java
      /**
      * 返回当前拍摄的所有视频个数
@@ -113,4 +121,3 @@ RecordClipModel：每段视频进度信息
           mRecordProgressCtl.rollback();
           updateDeleteView();
 ```
-
