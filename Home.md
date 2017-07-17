@@ -2,10 +2,17 @@
 ## 1. 集成说明 
 - 短视频相关jar(必选)   
 > [libksysv.jar](https://github.com/ksvc/KSYMediaEditorKit_Android/blob/master/libs/libsv/libksysv.jar)   
-可通过jcenter依赖：`compile 'com.ksyun.media:libksysv-java:0.8.3'`
+可通过jcenter依赖：`compile 'com.ksyun.media:libksysv-java:1.0.2'`
  
-- 金山云[Android融合库](https://github.com/ksvc/KSYLive_Android)SDK(必选,当前版本暂时不支持使用jcenter来依赖融合库)
-> [libksylive](https://github.com/ksvc/KSYMediaEditorKit_Android/tree/master/libs/libsv/liblive)  
+- 金山云[Android融合库](https://github.com/ksvc/KSYLive_Android)SDK(必选)
+``` gradle
+dependencies {
+    compile 'com.ksyun.media:libksylive-java:2.4.0'
+    compile 'com.ksyun.media:libksylive-arm64:2.4.0'
+    compile 'com.ksyun.media:libksylive-armv7a:2.4.0'
+    compile 'com.ksyun.media:libksylive-x86:2.4.0'
+}
+```  
 
 - [KS3](https://docs.ksyun.com/read/latest/65/_book/sdk/android.html)上传SDK(必须，可以不用ks3的功能，但是SDK内部集成了ks3的上传逻辑，所以必须依赖ks3关联jar)  
 > 通过jcenter方式依赖ks3的关联jar    
@@ -18,9 +25,9 @@ dependencies {
 }
 ```  
 - 动态贴纸相关库(可选)  
-> [faceunity_jar](https://github.com/ksvc/KSYMediaEditorKit_Android/blob/master/demo/app/libs/nama.jar)
-> [faceunity_so](https://github.com/ksvc/KSYMediaEditorKit_Android/blob/master/demo/app/libs/arm64-v8a/libnama.so)   
-demo中只集成了部分faceunity的贴纸，并且是临时鉴权，详细集成请移步[魔方平台](https://docs.ksyun.com/read/latest/142/_book/index.html)
+> [魔方_jar](https://github.com/ksvc/KSYMediaEditorKit_Android/blob/master/demo/app/libs/libkmcfilter.jar)
+> [魔方_aar](https://github.com/ksvc/KSYMediaEditorKit_Android/blob/master/demo/app/libs/arm64-v8a/sensearsdk-release.aar)   
+demo中只集成了魔方的动态贴纸，详细集成请移步[魔方平台](https://docs.ksyun.com/read/latest/142/_book/index.html)
 
 ## 2. 架构说明
 <img src="https://raw.githubusercontent.com/wiki/ksvc/KSYMediaEditorKit_Android/images/shortVideo.png" width = "708" height = "499.5" alt="图片名称" align=center />
