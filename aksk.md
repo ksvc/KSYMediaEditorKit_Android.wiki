@@ -1,5 +1,5 @@
 ### 如何获取ak sk
-* ak: AccessKey，访问密钥ID。由金山云颁发给您的AccessKey（长度为20个字符的ASCII字符串）。
+* ak: AccessKey，访问密钥ID。由金山云颁发给您的AccessKey（长度为26个字符的ASCII字符串）。
 * sk: SecretKey，私有访问密钥。由金山云颁发给您的SecretKey（长度为40个字符的ASCII字符串）。
 
 #### 1. 登录
@@ -22,6 +22,6 @@ https://console.ksyun.com/#!/home
 
 ![sk](https://raw.githubusercontent.com/wiki/ksvc/KSYMediaEditorKit_iOS/images/sk.png)
 
-> 访问密钥ID，长度为20个字符的ASCII字符串为ak。
+> 访问密钥ID，长度为26个字符的ASCII字符串为ak。
 
 > 私有访问密钥，长度为40个字符的ASCII字符串为sk。
