@@ -5,7 +5,6 @@
 |本地资源|水印logo|5KB
 |本地资源|贴纸|533KB|
 |本地资源|美颜|1.82M|
-|第三方资源|FaceUnity|67.42M|
 
 ### 1. 功能说明
 [KSYMediaEditorKit短视频SDK][KSYMediaEditorKit]内部集成了[直播SDK][ksylive]。[直播SDK][ksylive]提供了录制等底层多媒体处理能力。
