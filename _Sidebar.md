@@ -34,6 +34,10 @@
 ### 1.6 播放
 
 ## 2. 进阶功能说明
+### 2.1 付费功能
+* [[AR贴纸|ARFilter]]
+
+### 2.2 进阶操作
 * [[获取视频信息|https://github.com/ksvc/KSYMediaEditorKit_Android/wiki/ProbeMediaInfo]] 
 
 ## 3. DEBUG指导
