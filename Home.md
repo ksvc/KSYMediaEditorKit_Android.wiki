@@ -25,7 +25,7 @@ dependencies {
 }
 ```  
 - 动态贴纸相关库(可选)  
-demo中只集成了魔方的动态贴纸，详细集成请移步[魔方平台](https://docs.ksyun.com/read/latest/142/_book/index.html)
+  demo中只集成了[金山云魔方](https://docs.ksyun.com/read/latest/142/_book/index.html)的动态贴纸，详细集成请移步[AR贴纸](https://github.com/ksvc/KSYMediaEditorKit_Android/wiki/ARFilter)
 
 ## 2. 架构说明
 <img src="https://raw.githubusercontent.com/wiki/ksvc/KSYMediaEditorKit_Android/images/shortVideo.png" width = "708" height = "499.5" alt="图片名称" align=center />
