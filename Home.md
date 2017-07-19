@@ -25,8 +25,6 @@ dependencies {
 }
 ```  
 - 动态贴纸相关库(可选)  
-> [魔方_jar](https://github.com/ksvc/KSYMediaEditorKit_Android/blob/master/demo/app/libs/libkmcfilter.jar)
-> [魔方_aar](https://github.com/ksvc/KSYMediaEditorKit_Android/blob/master/demo/app/libs/arm64-v8a/sensearsdk-release.aar)   
 demo中只集成了魔方的动态贴纸，详细集成请移步[魔方平台](https://docs.ksyun.com/read/latest/142/_book/index.html)
 
 ## 2. 架构说明
