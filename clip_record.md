@@ -14,6 +14,7 @@ boolean startRecord(String recordUrl)
 ```  
 2. 停止当前视频拍摄  
 任何一段视频的拍摄停止都可以调用该接口
+接口为异步
 ```java
 void stopRecord()
 ``` 
