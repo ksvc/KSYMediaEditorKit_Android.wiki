@@ -18,16 +18,24 @@ SDK提供丰富的音频控制接口
      */
     public void setOriginAudioVolume(float volume)
 ``` 
-3. 编辑添加/删除背景音乐  
-> demo中编辑的背景音乐默认路径为/sdcard/test.mp3，需要往手机上copy一个这样的文件才能看到效果展示
+3. 编辑添加背景音乐  
 ```java
     /**
      * 添加背景音乐
-     * @param path 背景音乐的路径， 为null时删除背景音乐  
+     * @param path 背景音乐的路径
+     * @param loop true if loop this music, false if not.
      */
-    public void changeBgmMusic(final String path) 
+    public void startBgm(final String path, boolean loop) 
 ```   
-4. 编辑调整背景音乐的音量
+4. 编辑删除添加的背景音乐  
+>只能删除在编辑阶段添加的背景音乐，原是音频里面已经存在的背景音乐不能被删除
+```java
+     /**
+     * Stop bgm play.
+     */
+    public void stopBgm()
+``` 
+5. 编辑调整背景音乐的音量
 ```java
      /**
      * 设置背景音乐的音量
