@@ -11,7 +11,8 @@ KSYRecordKit类中提供以下两种回调接口，
 |        名称    	 |       数值      |       含义      |     msg1      |
 |------------------|:----------:|-------------------|-------------------|
 |KSY_STREAMER_CAMERA_INIT_DONE|1000|初始化完毕|N/A|
-|KSY_STREAMER_OPEN_STREAM_SUCCESS|0|录制成功开始|N/A|
+|KSY_STREAMER_OPEN_FILE_SUCCESS|1|录制成功开始|N/A|
+|KSY_STREAMER_FILE_RECORD_STOPPED |2|录制停止回调，下一次录制开始需要在收到该回调后再进行|N/A|
 
 ### 1.2 错误码表  
 
