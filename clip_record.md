@@ -14,7 +14,7 @@ boolean startRecord(String recordUrl)
 ```  
 2. 停止当前视频拍摄  
 任何一段视频的拍摄停止都可以调用该接口
-接口为异步
+接口为异步，接口返回后，会发送KSY_STREAMER_FILE_RECORD_STOPPED消息，下一次录制开始需要在接收到该消息后再进行  
 ```java
 void stopRecord()
 ``` 
