@@ -7,10 +7,10 @@
 - 金山云[Android融合库](https://github.com/ksvc/KSYLive_Android)SDK(必选)
 ``` gradle
 dependencies {
-    compile 'com.ksyun.media:libksylive-java:2.4.0'
-    compile 'com.ksyun.media:libksylive-arm64:2.4.0'
-    compile 'com.ksyun.media:libksylive-armv7a:2.4.0'
-    compile 'com.ksyun.media:libksylive-x86:2.4.0'
+    compile 'com.ksyun.media:libksylive-java:2.4.1'
+    compile 'com.ksyun.media:libksylive-arm64:2.4.1'
+    compile 'com.ksyun.media:libksylive-armv7a:2.4.1'
+    compile 'com.ksyun.media:libksylive-x86:2.4.1'
 }
 ```  
 
