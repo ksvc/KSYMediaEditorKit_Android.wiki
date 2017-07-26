@@ -16,6 +16,7 @@
 * [[断点拍摄|https://github.com/ksvc/KSYMediaEditorKit_Android/wiki/clip_record]]
 * [[水印|https://github.com/ksvc/KSYStreamer_Android/wiki/WaterMark]]  
 * [[前置摄像头镜像|https://github.com/ksvc/KSYStreamer_Android/wiki/front_camera_mirror]]  
+* [[曝光度调节|https://github.com/ksvc/KSYStreamer_Android/wiki/exposure]]  
 ### 1.3 编辑
 * [[初始化参数配置|https://github.com/ksvc/KSYMediaEditorKit_Android/wiki/Edit_Confi_Params]]  
 * [[编辑开始和停止|https://github.com/ksvc/KSYMediaEditorKit_Android/wiki/Edit_Start&Stop]] 
