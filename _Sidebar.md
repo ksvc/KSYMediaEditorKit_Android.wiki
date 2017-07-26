@@ -41,7 +41,7 @@
 * [[AR贴纸|ARFilter]]
 
 ### 2.2 进阶操作
-* [[获取视频信息|https://github.com/ksvc/KSYMediaEditorKit_Android/wiki/ProbeMediaInfo]] 
+* [[获取视频信息(时长、缩略图等)|https://github.com/ksvc/KSYMediaEditorKit_Android/wiki/ProbeMediaInfo]] 
 
 ## 3. DEBUG指导
 
