@@ -142,4 +142,8 @@ SDK对ks3上传做了基本封装，您也可以参考[ks3](https://www.ksyun.co
                     KS3ClientWrap.KS3UploadInfo bucketInfo = new KS3ClientWrap.KS3UploadInfo
                             ("ksvsdemo", mCurObjectKey, mPutObjectResponseHandler);
                     return bucketInfo;
+                ......
+             }
+          }
+     }
 ```
