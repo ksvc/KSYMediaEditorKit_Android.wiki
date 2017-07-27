@@ -36,6 +36,7 @@
 
 ### 1.6 播放
 * [[播放|https://github.com/ksvc/KSYMediaEditorKit_Android/wiki/player]] 
+
 ## 2. 进阶功能说明
 * [竞品调研报告](investigation)
 
