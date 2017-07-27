@@ -1,7 +1,8 @@
 ## 视频预览  
 短视频Demo中演示了合成上传后的视频的预览  
 
-### 1. 获取上传后播放地址 
+### 1. 获取上传后播放地址   
+[server](https://github.com/ksvc/KSYMediaEditorKit_iOS/tree/master/server))实现仅供参考，不提供上线服务  
 ```java   
     //获取ks3播放地址，仅供demo使用，不提供上线服务
     private static String FILE_URL_SERVER = "http://ksvs-demo.ks-live.com:8720/api/upload/ks3/signurl";
@@ -38,4 +39,3 @@
 ```   
 ### 2. 播放视频  
 Demo中使用[金山云播放SDK](https://github.com/ksvc/KSYMediaPlayer_Android)进行视频的预览，详细请移步对应wiki
-
