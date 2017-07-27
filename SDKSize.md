@@ -1,6 +1,8 @@
+### 版本号：1.0.4  
+
 | 类型 |包名（资源名）|包大小（增量）| 可选项|
 |--|--|--|--|
-|短视频SDK|ksylive.jar + libksylive.so<br>libksyplayer.jar<br>libksysv.jar<br>libksystat.jar<br>isoparser-1.1.22.jar|3.8M（仅含armeabi-v7a平台）<br>16.5M（全平台）| 必选|
+|短视频SDK|ksylive.jar + libksylive.so<br>libksyplayer.jar<br>libksysv.jar<br>libksystat.jar<br>libksyamp.so|4.2M（仅含armeabi-v7a平台）<br>14.2M（全平台）| 必选|
 |KS3云存储SDK|com.ksyun.ks3:ks3androidsdk:1.4.1|300KB，可以不使用功能，但是SDK内部包含了ks3的上传功能因此需要依赖|必须|
 |本地资源|水印logo|5KB| 可选|
 |本地资源|贴纸|533KB|可选|
