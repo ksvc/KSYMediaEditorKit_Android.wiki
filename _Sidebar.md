@@ -31,7 +31,9 @@
 * [[合成参数设置|https://github.com/ksvc/KSYMediaEditorKit_Android/wiki/compose]]
 * [[开始停止合成|https://github.com/ksvc/KSYMediaEditorKit_Android/wiki/start_and_stop_compose]]
 * [[合成状态消息回调|https://github.com/ksvc/KSYMediaEditorKit_Android/wiki/compose_stat_callback]]  
-### 1.5 上传
+### 1.5 上传  
+* [[产出内容&上传|https://github.com/ksvc/KSYMediaEditorKit_Android/wiki/content_upload/_edit]]  
+
 ### 1.6 播放
 
 ## 2. 进阶功能说明
