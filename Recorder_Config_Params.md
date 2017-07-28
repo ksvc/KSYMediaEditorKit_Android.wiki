@@ -7,13 +7,13 @@ KSYRecordKit类的setXXX接口
 
 ### 1. 录制前必须设置的参数：  
 * [录制文件路径](#jump_record_path)  
-* [编码类型](#编码类型)，默认[ENCODE_METHOD_SOFTWAR](http://ksvc.github.io/KSYStreamer_Android/docs/reference/com/ksyun/media/streamer/kit/StreamerConstants.html#ENCODE_METHOD_SOFTWARE)（软编模式） 
-* [视频编码格式](#视频编码格式)，默认[AVConst.CODEC_ID_AVC](http://ksvc.github.io/KSYStreamer_Android/docs/reference/com/ksyun/media/streamer/framework/AVConst.html#CODEC_ID_AVC)
-* [预览分辨率](#预览分辨率)，默认[VIDEO_RESOLUTION_360P](http://ksvc.github.io/KSYStreamer_Android/docs/reference/com/ksyun/media/streamer/kit/StreamerConstants.html#VIDEO_RESOLUTION_360P)
-* [录制分辨率](#录制分辨率)，默认[VIDEO_RESOLUTION_360P](http://ksvc.github.io/KSYStreamer_Android/docs/reference/com/ksyun/media/streamer/kit/StreamerConstants.html#VIDEO_RESOLUTION_360P)
-* [最大关键帧间隔](#最大关键帧间隔)，默认值3.0
-* [音频编码参数](#音频编码参数)
-* [横竖屏设置](#横竖屏设置)，默认竖屏  
+* [编码类型](#jump_encode_type)，默认[ENCODE_METHOD_SOFTWAR](http://ksvc.github.io/KSYStreamer_Android/docs/reference/com/ksyun/media/streamer/kit/StreamerConstants.html#ENCODE_METHOD_SOFTWARE)（软编模式） 
+* [视频编码格式](#jump_vencode_type)，默认[AVConst.CODEC_ID_AVC](http://ksvc.github.io/KSYStreamer_Android/docs/reference/com/ksyun/media/streamer/framework/AVConst.html#CODEC_ID_AVC)
+* [预览分辨率](#jump_preview_resolution)，默认[VIDEO_RESOLUTION_360P](http://ksvc.github.io/KSYStreamer_Android/docs/reference/com/ksyun/media/streamer/kit/StreamerConstants.html#VIDEO_RESOLUTION_360P)
+* [录制分辨率](#jump_record_resolution)，默认[VIDEO_RESOLUTION_360P](http://ksvc.github.io/KSYStreamer_Android/docs/reference/com/ksyun/media/streamer/kit/StreamerConstants.html#VIDEO_RESOLUTION_360P)
+* [最大关键帧间隔](#jump_gop)，默认值3.0
+* [音频编码参数](#jump_aencode_type)
+* [横竖屏设置](#jump_pv_screen)，默认竖屏  
 
 ### 2. 详细说明
 #### 2.1 <a name="jump_record_path">录制路径</a>  
@@ -22,7 +22,7 @@ KSYRecordKit类的setXXX接口
 
 设置接口:[startRecord](https://ksvc.github.io/KSYMediaEditorKit_Android/docs/reference/com/ksyun/media/shortvideo/kit/KSYRecordKit.html#startRecord(java.lang.String))，在录制开始时直接设置即可  
 
-#### 2.2 编码类型
+#### 2.2 <a name="jump_encode_type">编码类型</a> 
 ##### 2.2.1 三种编码模式
 
 * 软编模式：[ENCODE_METHOD_SOFTWARE](http://ksvc.github.io/KSYStreamer_Android/docs/reference/com/ksyun/media/streamer/kit/StreamerConstants.html#ENCODE_METHOD_SOFTWARE)  
@@ -40,14 +40,14 @@ KSYRecordKit类的setXXX接口
 ##### 2.2.2 设置接口
 [setEncodeMethod](http://ksvc.github.io/KSYStreamer_Android/docs/reference/com/ksyun/media/streamer/kit/KSYStreamer.html#setEncodeMethod(int))，该接口在录制过程中设置会抛异常IllegalStateException  
 
-#### 2.3 视频编码格式
+#### 2.3  <a name="jump_encode_type">视频编码格式</a>
 可通过 [setVideoCodecId(int)](http://ksvc.github.io/KSYStreamer_Android/docs/reference/com/ksyun/media/streamer/kit/KSYStreamer.html#setVideoCodecId(int)) 接口设置。可取值有：
 * AVConst.CODEC_ID_AVC 使用H264编码
 * AVConst.CODEC_ID_HEVC 使用H265编码
 
 该属性与软硬编设置是独立的，如果设置为硬编264模式，而机型不支持的话，会fallback到264软编模式。
 
-#### 2.4 预览分辨率
+#### 2.4  <a name="jump_preview_resolution">预览分辨率</a>
 设置方法有以下两种：
 * 固定分辨率设置：[setPreviewResolution(int)](http://ksvc.github.io/KSYStreamer_Android/docs/reference/com/ksyun/media/streamer/kit/KSYStreamer.html#setPreviewResolution(int))  
 定义的分辨率指明了录制分辨率短边的长度，长边会根据录制设备屏幕比例计算(不包括navigation bar的高度)  
@@ -67,7 +67,7 @@ KSYRecordKit类的setXXX接口
 
 > 该接口在录制过程中设置无效，设置会在下一次[startCameraPreview](http://ksvc.github.io/KSYStreamer_Android/docs/reference/com/ksyun/media/streamer/kit/KSYStreamer.html#startCameraPreview())时生效  
 
-#### 2.5 录制分辨率  
+#### 2.5  <a name="jump_record_resolution">录制分辨率</a>
 支持以下两种方式设置：  
 * 固定分辨率设置：[setTargetResolution(int)](http://ksvc.github.io/KSYStreamer_Android/docs/reference/com/ksyun/media/streamer/kit/KSYStreamer.html#setTargetResolution(int))  
 定义的分辨率指明了录制分辨率短边的长度，长边会根据录制设备屏幕比例计算(不包括navigation bar的高度)  
@@ -110,7 +110,7 @@ setXXXKBitrate型接口的码率单位为**kbps**, setXXXBitrate型接口的码�
 |540p|700|
 |720p|1000|
 
-#### 2.8 最大关键帧间隔
+#### 2.8  <a name="jump_gop">最大关键帧间隔</a>
 
 最大关键帧间隔，一般说的GOP长度。每一个关键帧表示随机访问的点，但是关键帧的大小比非关键帧大很多。
 
@@ -121,7 +121,7 @@ setXXXKBitrate型接口的码率单位为**kbps**, setXXXBitrate型接口的码�
 [setIFrameInterval(float)](http://ksvc.github.io/KSYStreamer_Android/docs/reference/com/ksyun/media/streamer/kit/KSYStreamer.html#setIFrameInterval(float))
 > 接口在录制过程中设置，只能在下一次调用[startRecord](https://ksvc.github.io/KSYMediaEditorKit_Android/docs/reference/com/ksyun/media/shortvideo/kit/KSYRecordKit.html#startRecord(java.lang.String))时生效  
 
-#### 2.9 音频编码参数
+#### 2.9  <a name="jump_aencode_type">音频编码参数</a>
 ##### 2.9.1 音频采样率
 * 设置接口：[setAudioSampleRate(int)](http://ksvc.github.io/KSYStreamer_Android/docs/reference/com/ksyun/media/streamer/kit/KSYStreamer.html#setAudioSampleRate(int))
 
@@ -133,7 +133,7 @@ setXXXKBitrate型接口的码率单位为**kbps**, setXXXBitrate型接口的码�
 参见: [setAudioChannels(int)](http://ksvc.github.io/KSYStreamer_Android/docs/reference/com/ksyun/media/streamer/kit/KSYStreamer.html#setAudioChannels(int))  
 建议在开启背景音乐录制时设置为双声道(立体声)。  
 
-#### 2.10 横竖屏设置
+#### 2.10  <a name="jump_pv_screen">横竖屏设置</a>
 设置横竖屏代表预览画面需要旋转的角度，对于横屏，需要旋转90或者270度，对于竖屏需要旋转0或者180度
 
 * 通过接口[setRotateDegrees](http://ksvc.github.io/KSYStreamer_Android/docs/reference/com/ksyun/media/streamer/kit/KSYStreamer.html#setRotateDegrees(int))
