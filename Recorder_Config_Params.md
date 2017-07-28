@@ -16,7 +16,7 @@ KSYRecordKit类的setXXX接口
 * [横竖屏设置](#横竖屏设置)，默认竖屏  
 
 ### 2. 详细说明
-#### 2.1 录制路径  
+#### 2.1 <a name="jump_1">录制路径</a>  
 录制的本地文件路径  
 例如：/sdcard/ksy_sv_rec_test/test.mp4 
 
