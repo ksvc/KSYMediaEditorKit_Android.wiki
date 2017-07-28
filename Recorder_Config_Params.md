@@ -40,7 +40,7 @@ KSYRecordKit类的setXXX接口
 ##### 2.2.2 设置接口
 [setEncodeMethod](http://ksvc.github.io/KSYStreamer_Android/docs/reference/com/ksyun/media/streamer/kit/KSYStreamer.html#setEncodeMethod(int))，该接口在录制过程中设置会抛异常IllegalStateException  
 
-#### 2.3  <a name="jump_encode_type">视频编码格式</a>
+#### 2.3  <a name="jump_vencode_type">视频编码格式</a>
 可通过 [setVideoCodecId(int)](http://ksvc.github.io/KSYStreamer_Android/docs/reference/com/ksyun/media/streamer/kit/KSYStreamer.html#setVideoCodecId(int)) 接口设置。可取值有：
 * AVConst.CODEC_ID_AVC 使用H264编码
 * AVConst.CODEC_ID_HEVC 使用H265编码
