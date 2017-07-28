@@ -6,7 +6,7 @@ KSYRecordKit类的setXXX接口
 ```
 
 ### 1. 录制前必须设置的参数：  
-* [录制文件路径](#录制路径)  
+* [录制文件路径](#jump_record_path)  
 * [编码类型](#编码类型)，默认[ENCODE_METHOD_SOFTWAR](http://ksvc.github.io/KSYStreamer_Android/docs/reference/com/ksyun/media/streamer/kit/StreamerConstants.html#ENCODE_METHOD_SOFTWARE)（软编模式） 
 * [视频编码格式](#视频编码格式)，默认[AVConst.CODEC_ID_AVC](http://ksvc.github.io/KSYStreamer_Android/docs/reference/com/ksyun/media/streamer/framework/AVConst.html#CODEC_ID_AVC)
 * [预览分辨率](#预览分辨率)，默认[VIDEO_RESOLUTION_360P](http://ksvc.github.io/KSYStreamer_Android/docs/reference/com/ksyun/media/streamer/kit/StreamerConstants.html#VIDEO_RESOLUTION_360P)
@@ -16,7 +16,7 @@ KSYRecordKit类的setXXX接口
 * [横竖屏设置](#横竖屏设置)，默认竖屏  
 
 ### 2. 详细说明
-#### 2.1 <a name="录制路径">录制路径</a>  
+#### 2.1 <a name="jump_record_path">录制路径</a>  
 录制的本地文件路径  
 例如：/sdcard/ksy_sv_rec_test/test.mp4 
 
