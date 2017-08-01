@@ -6,17 +6,13 @@ AuthInfoManager 单例完成了鉴权信息的初始化，该示例支持两种�
 #### 1.1 联网授权
 ```
     /**
-     * set auth info<br/>
-     * get from AppServer
+     * set AuthInfoManager  initial information<br/>
+     * get Authorization from AppServer, do not store AccessKey&SecretKey in app code.
      *
      * @param auth    Authorization
      * @param date    x-amz-date
      */
-    public void setAuthInfo(String auth, String date) {
-        mAuthString = auth;
-        mAuthDate = date;
-    }
-
+    public void setAuthInfo(String auth, String date);
 ```
 联网鉴权依赖开发者基于自己的AccessKey和SecretKey，计算出鉴权串，计算过程在服务器端完成。
 
@@ -28,12 +24,10 @@ AuthInfoManager 单例完成了鉴权信息的初始化，该示例支持两种�
 > [v0.8.2版本](https://github.com/ksvc/KSYMediaEditorKit_Android/releases/tag/v_0.8.2)后支持离线鉴权
 ```
  /**
-     * set token for auth
+     * set token information for AuthInfoManager 
      * @param token
      */
-    public void setAuthInfo(String token) {
-        mToken = token;
-    }
+    public void setAuthInfo(String token);
 ```
 离线鉴权输入的token是一个常量字符串，在APP代码里面写死即可一直使用。
 
