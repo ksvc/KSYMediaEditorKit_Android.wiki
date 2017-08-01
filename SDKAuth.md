@@ -1,19 +1,65 @@
 ## SDK鉴权
-### 1. 成为开发者
+使用[KSYMediaEditorKit][KSYMediaEditorKit]前，需要对SDK进去授权。授权未通过，会导致合成失败。
+
+### 一. 鉴权类型
+AuthInfoManager 单例完成了鉴权信息的初始化，该示例支持两种初始化方法。
+#### 1.1 联网授权
+```
+    /**
+     * set auth info<br/>
+     * get from AppServer
+     *
+     * @param auth    Authorization
+     * @param date    x-amz-date
+     */
+    public void setAuthInfo(String auth, String date) {
+        mAuthString = auth;
+        mAuthDate = date;
+    }
+
+```
+联网鉴权依赖开发者基于自己的AccessKey和SecretKey，计算出鉴权串，计算过程在服务器端完成。
+
+联网鉴权的缺点：
+1. 每次使用短视频接口都需要请求一次SDK的鉴权串，如果网络请求失败将导致短视频SDK功能不可用。
+1. 不能在无网情况下使用短视频SDK。
+
+#### 1.2 离线鉴权
+> [v0.8.2版本](https://github.com/ksvc/KSYMediaEditorKit_Android/releases/tag/v_0.8.2)后支持离线鉴权
+```
+ /**
+     * set token for auth
+     * @param token
+     */
+    public void setAuthInfo(String token) {
+        mToken = token;
+    }
+```
+离线鉴权输入的token是一个常量字符串，在APP代码里面写死即可一直使用。
+
+**离线鉴权的优点：**
+1. 使用短视频SDK无需联网请求，短视频SDK功能不会出现不可用的情况；
+1. 手机无网情况下也能使用短视频SDK；
+
+**离线鉴权的缺点：**
+1. 未开发给普通开发者，需要通过金山云商务接入；
+1. 当前只开放给部分商务客户使用；
+### 二. 联网鉴权使用指南
+#### 2.1 成为开发者
 开发者使用[KSYMediaEditorKit][KSYMediaEditorKit]需要在金山云注册成为开发者，请在[金山云官网][ksyun]开通帐号，获取开发者角色的ak/sk信息。
 
 成为[金山云][ksyun]的开发者，并不需要付费。如何获取ak/sk，请见[ak/sk获取说明wiki](https://github.com/ksvc/KSYMediaEditorKit_Android/wiki/aksk)。
 
 >使用[KSYMediaEditorKit短视频编辑SDK][KSYMediaEditorKit]是免费的，可以免费集成至自己的商业产品中。
 
-### 2. 产生SDK鉴权串
+#### 2.2 产生SDK鉴权串
 APP尽量提前获取SDK鉴权串，以下两个时节可以向自己的APP Server请求SDK鉴权串（其他时机也可以）：
 * APP初始化时，下发SDK鉴权串
 * 当用户跳转到短视频页面时，向APP Server请求SDK鉴权串
 
 产生SDK鉴权串，需要开发者服务自己产生。产生逻辑和直播推流URL鉴权、播放URL鉴权逻辑类似（逻辑类似，实现场景可以参考）。
 
-### 3. 服务器代码
+#### 2.3 服务器生成鉴权串示例代码
 计算SDK鉴权串，需要三个参数：
 * 开发者ak
 * 开发者sk
@@ -37,7 +83,7 @@ APP尽量提前获取SDK鉴权串，以下两个时节可以向自己的APP Serv
 
 >包名可以出现在SDK鉴权串请求中，或者根据业务从服务器中初始化
 
-#### 3.1 鉴权服务返回
+##### 2.3.1 鉴权服务返回
 [KSYMediaEditorKit][KSYMediaEditorKit]初始化SDK依赖的字段包括：
 * Authorization
 * x-amz-date
@@ -59,7 +105,7 @@ APP尽量提前获取SDK鉴权串，以下两个时节可以向自己的APP Serv
 1. DATA/RetCode/RetMsg 字段是业务层传输风格，不是必须项
 2. SDK鉴权初始化依赖Authorization、x-amz-date
 
-#### 3.2 客户端初始化
+##### 2.3.2 客户端初始化
 * APP首先向自己的服务发起鉴权请求，获取到的HTTP response data
 ``` java
      //开启异步任务，向AppServer请求鉴权信息, AUTH_SERVER_URI为你的AppServer地址
@@ -90,10 +136,17 @@ APP尽量提前获取SDK鉴权串，以下两个时节可以向自己的APP Serv
      ......
 ```
 
-### 4. 问题定位
+#### 2.4 问题定位
 
 1. 确保服务器代码中初始化的ak/sk来自于金山云控制台  
 2. 确保计算的APP 包名对应了正确的APP   
+
+### 三. 离线鉴权使用指南
+向[金山云商务][ksyun]提供集成[短视频SDK][KSYMediaEditorKit]的APP 包名，商务会提供永久离线鉴权通过的token。
+
+将token以常量字符串方式存储于APP代码中，在初始化[KSYMediaEditorKit][KSYMediaEditorKit]传入即可。
+
+> 每个token只对当前包名有效，其他人逆向拿到token也没有用处。可以直接存储于java代码中。
 
 [ksyun]:https://www.ksyun.com/
 [KSYMediaEditorKit]:https://github.com/ksvc/KSYMediaEditorKit_Android
