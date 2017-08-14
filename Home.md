@@ -1,13 +1,13 @@
 # 金山云短视频编辑SDK主页
 ## 1. 集成说明 
 - 短视频相关jar&so(必选)   
-* jar
+> jar
 > [libksysv.jar](https://github.com/ksvc/KSYMediaEditorKit_Android/tree/master/libs/libsv/libksysv.jar)  
 > [libksyplayer.jar](https://github.com/ksvc/KSYMediaEditorKit_Android/tree/master/libs/libsv/libksyplayer.jar)
 > [libksystat.jar](https://github.com/ksvc/KSYMediaEditorKit_Android/tree/master/libs/libsv/libksystat.jar)
 > [ksylive.jar](https://github.com/ksvc/KSYMediaEditorKit_Android/tree/master/libs/libsv/ksylive.jar)    
 可通过jcenter依赖：`compile 'com.ksyun.media:libksysv-java:1.1.3'`
-* so
+> so
 > [libksyapm.so](https://github.com/ksvc/KSYMediaEditorKit_Android/tree/master/libs/libsv) 
 > [libksylive.so](https://github.com/ksvc/KSYMediaEditorKit_Android/tree/master/libs/libsv)  
 可通过jcenter依赖：
@@ -31,12 +31,14 @@ dependencies {
   demo中只集成了[金山云魔方](https://docs.ksyun.com/read/latest/142/_book/index.html)的动态贴纸，详细集成请移步[AR贴纸](https://github.com/ksvc/KSYMediaEditorKit_Android/wiki/ARFilter)  
 >libkmcfilter.jar  
 >sensearsdk-release.aar  
-通过jcenter依赖
+通过center依赖
+``` gradle
 dependencies {
     compile 'com.ksyun.mc:libkmcfilter_sensetime:1.0.4'
     compile 'com.ksyun.mc:SenseTimeAR:1.0
 }
-``` 
+```   
+
 ## 2. 架构说明
 <img src="https://raw.githubusercontent.com/wiki/ksvc/KSYMediaEditorKit_Android/images/shortVideo.png" width = "708" height = "499.5" alt="图片名称" align=center />
 
