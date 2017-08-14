@@ -1,22 +1,19 @@
 # 金山云短视频编辑SDK主页
 ## 1. 集成说明 
-- 短视频相关jar&so(必选)   
-* jar
-> [libksysv.jar](https://github.com/ksvc/KSYMediaEditorKit_Android/tree/master/libs/libsv/libksysv.jar)  
-> [libksyplayer.jar](https://github.com/ksvc/KSYMediaEditorKit_Android/tree/master/libs/libsv/libksyplayer.jar)
-> [libksystat.jar](https://github.com/ksvc/KSYMediaEditorKit_Android/tree/master/libs/libsv/libksystat.jar)
-> [ksylive.jar](https://github.com/ksvc/KSYMediaEditorKit_Android/tree/master/libs/libsv/ksylive.jar)    
-可通过jcenter依赖：`compile 'com.ksyun.media:libksysv-java:1.1.3'`
-* so
-> [libksyapm.so](https://github.com/ksvc/KSYMediaEditorKit_Android/tree/master/libs/libsv) 
-> [libksylive.so](https://github.com/ksvc/KSYMediaEditorKit_Android/tree/master/libs/libsv)  
-可通过jcenter依赖：
+- 短视频相关jar(必选)   
+> [libksysv.jar](https://github.com/ksvc/KSYMediaEditorKit_Android/blob/master/libs/libsv/libksysv.jar)   
+可通过jcenter依赖：`compile 'com.ksyun.media:libksysv-java:1.0.4'`
+ 
+- 金山云[Android融合库](https://github.com/ksvc/KSYLive_Android)SDK(必选)
 ``` gradle
-    compile 'com.ksyun.media:libksysv-java:1.1.3'
-    compile 'com.ksyun.media:libksysv-arm64:1.1.3'
-    compile 'com.ksyun.media:libksysv-armv7a:1.1.3'
-    compile 'com.ksyun.media:libksysv-x86:1.1.3'
-``` 
+dependencies {
+    compile 'com.ksyun.media:libksylive-java:2.4.1'
+    compile 'com.ksyun.media:libksylive-arm64:2.4.1'
+    compile 'com.ksyun.media:libksylive-armv7a:2.4.1'
+    compile 'com.ksyun.media:libksylive-x86:2.4.1'
+}
+```  
+
 - [KS3](https://docs.ksyun.com/read/latest/65/_book/sdk/android.html)上传SDK(必须，可以不用ks3的功能，但是SDK内部集成了ks3的上传逻辑，所以必须依赖ks3关联jar)  
 > 通过jcenter方式依赖ks3的关联jar    
 > volley及org.apache.http.Header依赖（同步获取ks3的token时使用） 
@@ -28,13 +25,18 @@ dependencies {
 }
 ```  
 - 动态贴纸相关库(可选)  
-  demo中只集成了[金山云魔方](https://docs.ksyun.com/read/latest/142/_book/index.html)的动态贴纸，详细集成请移步[AR贴纸](https://github.com/ksvc/KSYMediaEditorKit_Android/wiki/ARFilter)  
+  demo中只集成了[金山云魔方](https://docs.ksyun.com/read/latest/142/_book/index.html)的动态贴纸，详细集成请移步[AR贴纸](https://github.com/ksvc/KSYMediaEditorKit_Android/wiki/ARFilter)
 >libkmcfilter.jar  
 >sensearsdk-release.aar  
-通过jcenter依赖
+
+``` gradle
+repositories {
+    flatDir {
+        dirs 'libs'
+    }
+}
 dependencies {
-    compile 'com.ksyun.mc:libkmcfilter_sensetime:1.0.4'
-    compile 'com.ksyun.mc:SenseTimeAR:1.0
+    compile (name:'sensearsdk-release', ext: 'aar')
 }
 ``` 
 ## 2. 架构说明
