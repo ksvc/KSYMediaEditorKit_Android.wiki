@@ -18,6 +18,7 @@
 * [[前置摄像头镜像|https://github.com/ksvc/KSYStreamer_Android/wiki/front_camera_mirror]]  
 * [[曝光度调节|https://github.com/ksvc/KSYMediaEditorKit_Android/wiki/exposure]]  
 * [[手动对焦变焦|https://github.com/ksvc/KSYStreamer_Android/wiki/AutoFocus&Zoom]]  
+* [[音频降噪|https://github.com/ksvc/KSYStreamer_Android/wiki/Audio_NoiseSuppression]] 
 
 ### 1.3 编辑
 * [[初始化参数配置|https://github.com/ksvc/KSYMediaEditorKit_Android/wiki/Edit_Confi_Params]]  
