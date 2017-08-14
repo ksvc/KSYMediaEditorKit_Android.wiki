@@ -1,13 +1,13 @@
 # 金山云短视频编辑SDK主页
 ## 1. 集成说明 
 - 短视频相关jar&so(必选)   
-> jar
+ **jar**
 > [libksysv.jar](https://github.com/ksvc/KSYMediaEditorKit_Android/tree/master/libs/libsv/libksysv.jar)  
 > [libksyplayer.jar](https://github.com/ksvc/KSYMediaEditorKit_Android/tree/master/libs/libsv/libksyplayer.jar)
 > [libksystat.jar](https://github.com/ksvc/KSYMediaEditorKit_Android/tree/master/libs/libsv/libksystat.jar)
 > [ksylive.jar](https://github.com/ksvc/KSYMediaEditorKit_Android/tree/master/libs/libsv/ksylive.jar)    
 可通过jcenter依赖：`compile 'com.ksyun.media:libksysv-java:1.1.3'`
-> so
+**so**
 > [libksyapm.so](https://github.com/ksvc/KSYMediaEditorKit_Android/tree/master/libs/libsv) 
 > [libksylive.so](https://github.com/ksvc/KSYMediaEditorKit_Android/tree/master/libs/libsv)  
 可通过jcenter依赖：
