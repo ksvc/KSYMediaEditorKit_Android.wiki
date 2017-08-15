@@ -1,6 +1,6 @@
-## Android短视频SDK合成性能测试报告
+## Android短视频SDK合成时长对比报告
 ### 测试环境
-* SDK版本：Android短视频SDK 版本、V1.1.2版本；iOS短视频SDK V1.1.0版本
+* SDK版本：Android短视频SDK V1.0.4版本、V1.1.2版本；iOS短视频SDK V1.1.0版本
 * 机型：
 
 ||机型|CPU|
@@ -15,9 +15,11 @@
 ||OPPO r9s plus|高通骁龙652(MSM8976)|
 ||iPhone6|A8|
 
-* 原始视频：
+* [原始视频](https://ks3-cn-beijing.ksyun.com/mobile/composeTestVideo.mp4)：使用三星S8后置摄像头录制时长1min的视频
+
+  - 分辨率：1080P | 视频码率：1.7M | 视频帧率：30fps | 音频码率：255K | 编码方式：H264
 * 合成参数设置：
-> 分辨率：540P  视频码率：1.2M  视频帧率：30fps  音频码率：96K
+  - 分辨率：540P  | 视频码率：1.2M | 视频帧率：30fps | 音频码率：96K  | 编码方式：H264
 ### 测试方案
 * 合成时长：在收到SHORTVIDEO_COMPOSE_FINISHED回调后获取一次系统时间，startCompose前获取一次系统时间，合成时长为两者之差
 ### 测试结论
