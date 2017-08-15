@@ -134,7 +134,8 @@ setXXXKBitrate型接口的码率单位为**kbps**, setXXXBitrate型接口的码�
 建议在开启背景音乐录制时设置为双声道(立体声)。  
 
 #### 2.10  <a name="jump_pv_screen">横竖屏设置</a>
-设置横竖屏代表预览画面需要旋转的角度，对于横屏，需要旋转90或者270度，对于竖屏需要旋转0或者180度
+设置横竖屏代表预览画面需要旋转的角度，对于横屏，需要旋转90或者270度，对于竖屏需要旋转0或者180度  
+> Demo中只演示了竖屏录制UI，您可通过此接口适配横屏录制
 
 * 通过接口[setRotateDegrees](http://ksvc.github.io/KSYStreamer_Android/docs/reference/com/ksyun/media/streamer/kit/KSYStreamer.html#setRotateDegrees(int))
 参考代码
