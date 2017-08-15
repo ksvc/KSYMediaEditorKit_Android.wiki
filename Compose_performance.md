@@ -17,7 +17,7 @@
   - 分辨率：1080P | 视频码率：1.7M | 视频帧率：30fps | 音频码率：255K | 编码方式：H264
 * 合成参数设置：
   - 分辨率：540P  | 视频码率：1.2M | 视频帧率：30fps | 音频码率：96K  | 编码方式：H264
-  - [软编合成视频](https://ks3-cn-beijing.ksyun.com/mobile/software.mp4) | [硬编合成视频](https://ks3-cn-beijing.ksyun.com/mobile/hardware.mp4)
+  - [软编合成后的视频](https://ks3-cn-beijing.ksyun.com/mobile/software.mp4)  |  [硬编合成后的视频](https://ks3-cn-beijing.ksyun.com/mobile/hardware.mp4)
 ### 测试方案
 * 合成时长：在收到SHORTVIDEO_COMPOSE_FINISHED回调后获取一次系统时间，startCompose前获取一次系统时间，合成时长为两者之差
 ### 测试结论
