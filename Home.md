@@ -2,20 +2,20 @@
 ## 1. 集成说明 
 - 短视频相关jar&so(必选)   
  **jar**
-> [libksysv.jar](https://github.com/ksvc/KSYMediaEditorKit_Android/tree/master/libs/libsv/libksysv.jar)  
-> [libksyplayer.jar](https://github.com/ksvc/KSYMediaEditorKit_Android/tree/master/libs/libsv/libksyplayer.jar)
-> [libksystat.jar](https://github.com/ksvc/KSYMediaEditorKit_Android/tree/master/libs/libsv/libksystat.jar)
-> [ksylive.jar](https://github.com/ksvc/KSYMediaEditorKit_Android/tree/master/libs/libsv/ksylive.jar)    
-可通过jcenter依赖：`compile 'com.ksyun.media:libksysv-java:1.1.3'`
+> [libksysv.jar](https://github.com/ksvc/KSYMediaEditorKit_Android/tree/master/libs/libsv/libksysv.jar)     
+> [libksyplayer.jar](https://github.com/ksvc/KSYMediaEditorKit_Android/tree/master/libs/libsv/libksyplayer.jar)  
+> [libksystat.jar](https://github.com/ksvc/KSYMediaEditorKit_Android/tree/master/libs/libsv/libksystat.jar)  
+> [ksylive.jar](https://github.com/ksvc/KSYMediaEditorKit_Android/tree/master/libs/libsv/ksylive.jar)      
+  
 **so**
 > [libksyapm.so](https://github.com/ksvc/KSYMediaEditorKit_Android/tree/master/libs/libsv) 
 > [libksylive.so](https://github.com/ksvc/KSYMediaEditorKit_Android/tree/master/libs/libsv)  
-可通过jcenter依赖：
+以上，均可通过jcenter依赖：
 ``` gradle
-    compile 'com.ksyun.media:libksysv-java:1.1.3'
-    compile 'com.ksyun.media:libksysv-arm64:1.1.3'
-    compile 'com.ksyun.media:libksysv-armv7a:1.1.3'
-    compile 'com.ksyun.media:libksysv-x86:1.1.3'
+    compile 'com.ksyun.media:libksysv-java:1.1.2'
+    compile 'com.ksyun.media:libksysv-arm64:1.1.2'
+    compile 'com.ksyun.media:libksysv-armv7a:1.1.2'
+    compile 'com.ksyun.media:libksysv-x86:1.1.2'
 ``` 
 - [KS3](https://docs.ksyun.com/read/latest/65/_book/sdk/android.html)上传SDK(必须，可以不用ks3的功能，但是SDK内部集成了ks3的上传逻辑，所以必须依赖ks3关联jar)  
 > 通过jcenter方式依赖ks3的关联jar    
