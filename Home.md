@@ -8,8 +8,9 @@
 > [ksylive.jar](https://github.com/ksvc/KSYMediaEditorKit_Android/tree/master/libs/libsv/ksylive.jar)      
   
 **so**
-> [libksyapm.so](https://github.com/ksvc/KSYMediaEditorKit_Android/tree/master/libs/libsv) 
-> [libksylive.so](https://github.com/ksvc/KSYMediaEditorKit_Android/tree/master/libs/libsv)  
+> [libksyapm.so](https://github.com/ksvc/KSYMediaEditorKit_Android/tree/master/libs/libsv)    
+> [libksylive.so](https://github.com/ksvc/KSYMediaEditorKit_Android/tree/master/libs/libsv)    
+
 以上，均可通过jcenter依赖：
 ``` gradle
     compile 'com.ksyun.media:libksysv-java:1.1.2'
