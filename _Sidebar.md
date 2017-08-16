@@ -51,7 +51,7 @@
 ### 2.2 进阶操作
 * [[获取视频信息(时长、缩略图等)|https://github.com/ksvc/KSYMediaEditorKit_Android/wiki/ProbeMediaInfo]] 
 
-## 3. DEBUG指导
+## 3. [DEBUG指导](https://github.com/ksvc/KSYMediaEditorKit_Android/wiki/BasicInfo)
 
 ## 4. [[API接口速查|https://ksvc.github.io/KSYMediaEditorKit_Android/docs/reference/packages.html]]
 ## 5. [联系我们](http://www.ksyun.com)
