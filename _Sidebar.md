@@ -11,7 +11,9 @@
 * [[包容量|SDKSize]]
 * [[变声变调|https://github.com/ksvc/KSYStreamer_Android/wiki/Audio_Filter]]
 
-### 1.2 录制  
+### 1.2 本地文件导入
+
+### 1.3 录制  
 * [[初始化参数配置|https://github.com/ksvc/KSYMediaEditorKit_Android/wiki/Recorder_Config_Params]]
 * [[断点拍摄|https://github.com/ksvc/KSYMediaEditorKit_Android/wiki/clip_record]]
 * [[水印|https://github.com/ksvc/KSYStreamer_Android/wiki/WaterMark]]  
@@ -20,7 +22,7 @@
 * [[手动对焦变焦|https://github.com/ksvc/KSYStreamer_Android/wiki/AutoFocus&Zoom]]  
 * [[音频降噪|https://github.com/ksvc/KSYStreamer_Android/wiki/Audio_NoiseSuppression]] 
 
-### 1.3 编辑
+### 1.4 编辑
 * [[初始化参数配置|https://github.com/ksvc/KSYMediaEditorKit_Android/wiki/Edit_Confi_Params]]  
 * [[编辑开始和停止|https://github.com/ksvc/KSYMediaEditorKit_Android/wiki/Edit_Start&Stop]] 
 * [[视频裁剪|https://github.com/ksvc/KSYMediaEditorKit_Android/wiki/video_range]]
@@ -31,11 +33,11 @@
 * [[音频裁剪|https://github.com/ksvc/KSYMediaEditorKit_Android/wiki/audio_range]]  
 * [[水印|https://github.com/ksvc/KSYMediaEditorKit_Android/wiki/edit_watermark]]  
 
-### 1.4 合成
+### 1.5 合成
 * [[合成参数设置|https://github.com/ksvc/KSYMediaEditorKit_Android/wiki/compose]]
 * [[开始停止合成|https://github.com/ksvc/KSYMediaEditorKit_Android/wiki/start_and_stop_compose]]
 * [[合成状态消息回调|https://github.com/ksvc/KSYMediaEditorKit_Android/wiki/compose_stat_callback]]  
-### 1.5 上传  
+### 1.6 上传  
 * [[产出内容&上传|https://github.com/ksvc/KSYMediaEditorKit_Android/wiki/content_upload]]  
 
 ### 1.6 播放
