@@ -1,7 +1,7 @@
 单个文件的导入  
 1. mp4/mov/3gp的文件可以直接导入，编辑模块可以直接处理。
 2. m3u8格式文件的导入  
-m3u8格式的文件，可以使用KSYRemuxKit转为mp4文件，示例代码为:
+m3u8格式的文件，可以使用KSYRemuxKit转为mp4文件，再交给编辑模块编辑，示例代码为:
 ```
     KSYRemuxKit ksyRemuxKit = new KSYRemuxKit();
     ksyRemuxKit.setOnInfoListener(new KSYRemuxKit.OnInfoListener() {
