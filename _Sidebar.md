@@ -12,6 +12,8 @@
 * [[变声变调|https://github.com/ksvc/KSYStreamer_Android/wiki/Audio_Filter]]
 
 ### 1.2 本地文件导入
+* [[单个文件|https://github.com/ksvc/KSYMediaEditorKit_Android/wiki/single_file_import]]  
+* [[多个文件|https://github.com/ksvc/KSYMediaEditorKit_Android/wiki/multiple_files]]
 
 ### 1.3 录制  
 * [[初始化参数配置|https://github.com/ksvc/KSYMediaEditorKit_Android/wiki/Recorder_Config_Params]]
