@@ -194,6 +194,13 @@ mKSYStickerView.removeSticker(id);
 mKSYStickerView.updateStickerInfo(index, start, end - start);  
 ```   
 
+### 3.4.4 更新预览贴纸的显示  
+(图片贴纸和字幕贴纸共用)    
+``` java 
+//暂停播放后，seek后，更新预览贴纸的显示
+mKSYEdit.updateStickerDraw()
+```  
+
 ### 3.5 部分demo接口说明  
 `StickerAdapter.OnStickerItemClick` 贴纸选择区域某个贴纸被选择  
 `SectionSeekLayout.OnSectionSeekListener` 片段信息变更回调  
@@ -222,11 +229,4 @@ mKSYStickerView.updateStickerInfo(index, start, end - start);
                 mEditKit.updateStickerDraw();
             }
         });
-```  
-
-### 3.4.2 更新预览贴纸的显示  
-(图片贴纸和字幕贴纸共用)    
-``` java 
-//暂停播放后，seek后，更新预览贴纸的显示
-mKSYEdit.updateStickerDraw()
 ```  
