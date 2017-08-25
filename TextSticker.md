@@ -2,6 +2,7 @@
 金山云短视频SDK提供字幕功能，支持在编辑部分添加字幕，并最终生合成到视频中
 字幕提供旋转、缩放、移动位置等功能    
 
+## 1.1.2及以下版本字幕使用说明
 ### 关键类说明  
 1. KSYTextView字幕预览控件，提供字幕的预览、添加、删除功能  （SDK内部提供）
 2. StickerHelpBoxInfo字幕辅助区域的画笔，用于提供字幕辅助区域的删除、旋转按钮及辅助区域绘制Paint （SDK内部提供）
@@ -31,7 +32,7 @@
 * KSYStickerView#setTextRectSelected(KSYTextView.OnTextRectSelected selected):提供选择字幕区域回调  
 * KSYStickerView#setEditText(EditText):设置字幕内容输入控件  
 * DrawTextParams：字幕内容信息，包含字幕背景，字幕画笔，字幕内容等  
-* KSYStickerView#addTextSticker(DrawTextParams params, StickerHelpBoxInfo helpBoxInfo):添加字幕
+* KSYStickerView#addTextSticker(DrawTextParams params, StickerHelpBoxInfo helpBoxInfo):添加字幕（可通过该接口添加多个字幕）
 
 ``` java
         //init begin
