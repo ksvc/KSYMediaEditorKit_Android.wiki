@@ -29,7 +29,7 @@
 * [[编辑开始和停止|https://github.com/ksvc/KSYMediaEditorKit_Android/wiki/Edit_Start&Stop]] 
 * [[视频裁剪|https://github.com/ksvc/KSYMediaEditorKit_Android/wiki/video_range]]
 * [[视频画布裁剪|https://github.com/ksvc/KSYMediaEditorKit_Android/wiki/Video_Crop]]
-* [[贴纸_1.2.2及以上版本|https://github.com/ksvc/KSYMediaEditorKit_Android/wiki/sticker
+* [[贴纸_1.2.2及以上版本|https://github.com/ksvc/KSYMediaEditorKit_Android/wiki/sticker]]
 * [[静态贴纸|https://github.com/ksvc/KSYMediaEditorKit_Android/wiki/static_sticker]]
 * [[静态字幕|https://github.com/ksvc/KSYMediaEditorKit_Android/wiki/TextSticker]]  
 * [[变速|https://github.com/ksvc/KSYMediaEditorKit_Android/wiki/speed_change]]  
