@@ -47,7 +47,8 @@
 
 ## 2. 进阶功能说明
 * [竞品调研报告](investigation)  
-* [[合成时长对比报告|https://github.com/ksvc/KSYMediaEditorKit_Android/wiki/Compose_performance]]
+* [[合成时长对比报告|https://github.com/ksvc/KSYMediaEditorKit_Android/wiki/Compose_performance]]  
+* [[编码性能|https://github.com/ksvc/KSYMediaEditorKit_Android/wiki/encode_profile]] 
 
 ### 2.1 付费功能
 * [[AR贴纸|ARFilter]]
