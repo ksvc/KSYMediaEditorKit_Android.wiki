@@ -53,6 +53,7 @@ Demo 关键类说明
 ### 3. 贴纸使用说明 
 ### 3.1 添加预览贴纸控件  
 在编辑预览的xml中添加KSYStickerView控件来进行贴纸的预览，并需要将该对象设置给SDK内部  
+> 所有贴纸只需要添加一个View即可
 ``` java
     //xml中添加控件
         <com.ksyun.media.shortvideo.view.KSYStickerView
