@@ -40,8 +40,9 @@
 
 ### 1.5 合成
 * [[合成参数设置|https://github.com/ksvc/KSYMediaEditorKit_Android/wiki/compose]]
+* [[状态和错误回调|https://github.com/ksvc/KSYMediaEditorKit_Android/wiki/compose_stat_callback]]  
 * [[开始停止合成|https://github.com/ksvc/KSYMediaEditorKit_Android/wiki/start_and_stop_compose]]
-* [[合成状态消息回调|https://github.com/ksvc/KSYMediaEditorKit_Android/wiki/compose_stat_callback]]  
+
 ### 1.6 上传  
 * [[产出内容&上传|https://github.com/ksvc/KSYMediaEditorKit_Android/wiki/content_upload]]  
 
