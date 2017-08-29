@@ -17,6 +17,7 @@
 
 ### 1.3 录制  
 * [[初始化参数配置|https://github.com/ksvc/KSYMediaEditorKit_Android/wiki/Recorder_Config_Params]]
+* [[状态和错误回调|https://github.com/ksvc/KSYMediaEditorKit_Android/wiki/record_error&info_listener]]
 * [[断点拍摄|https://github.com/ksvc/KSYMediaEditorKit_Android/wiki/clip_record]]
 * [[水印|https://github.com/ksvc/KSYStreamer_Android/wiki/WaterMark]]  
 * [[前置摄像头镜像|https://github.com/ksvc/KSYStreamer_Android/wiki/front_camera_mirror]]  
