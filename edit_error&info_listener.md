@@ -1,13 +1,13 @@
 ## 编辑过程消息回调  
 
 KSYEditKit类中提供以下两种回调接口 
-- OnInfoListener 编辑合成过程中状态变更事件回调，状态码为正数  
-- OnErrorListener 编辑合成过程中错误事件回调，状态码为负数    
+- OnInfoListener 包含编辑和合成过程中状态变更事件回调，状态码为正数  
+- OnErrorListener 包含编辑和合成过程中错误事件回调，状态码为负数    
 
 ### 2.1 状态码表  
 |        名称    	 |       数值      |       含义      |     msgs      |
 |------------------|:----------:|-------------------|-------------------|
-|SHORTVIDEO_EDIT_PREPARED|1|编辑视频预览准备结束|N/A|  
+|SHORTVIDEO_EDIT_PREPARED|1|编辑视频预览准备ok|N/A|  
 
 1.3.x版本后提供预览视频本身播放相关消息状态码，同样使用OnInfoListener返回，info状态码定义来自[播放消息定义][https://github.com/ksvc/KSYMediaPlayer_Android/wiki/KsyMediaPlayerConstants]
 
