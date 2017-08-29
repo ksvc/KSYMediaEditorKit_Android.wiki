@@ -3,7 +3,6 @@
 ## 1. 基本功能说明
 ### 1.1 通用
 * [[SDK鉴权|https://github.com/ksvc/KSYMediaEditorKit_Android/wiki/SDKAuth]]
-* [[状态和错误回调|https://github.com/ksvc/KSYMediaEditorKit_Android/wiki/Info&Error_Listener]]
 * [[音频编辑|https://github.com/ksvc/KSYMediaEditorKit_Android/wiki/audio_config]]
 * [[滤镜(特效)|https://github.com/ksvc/KSYStreamer_Android/wiki/style_filter]]
 * [[美颜|https://github.com/ksvc/KSYStreamer_Android/wiki/Video_Filter_Inner]]
@@ -44,7 +43,8 @@
 * [[开始停止合成|https://github.com/ksvc/KSYMediaEditorKit_Android/wiki/start_and_stop_compose]]
 
 ### 1.6 上传  
-* [[产出内容&上传|https://github.com/ksvc/KSYMediaEditorKit_Android/wiki/content_upload]]  
+* [[产出内容|https://github.com/ksvc/KSYMediaEditorKit_Android/wiki/content_upload]] 
+* [[上传|https://github.com/ksvc/KSYMediaEditorKit_Android/wiki/upload]] 
 
 ### 1.6 播放
 * [[播放|https://github.com/ksvc/KSYMediaEditorKit_Android/wiki/player]] 
