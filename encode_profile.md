@@ -9,11 +9,11 @@
 ### 1.1 性能档次说明    
 目前支持以下三个性能档次    
 * ENCODE_PROFILE_LOW_POWER     
-低功耗档次: cpu资源消耗较低, 视频质量差一些（硬编模式下对应 H264 的 baseline profile）
+低功耗档次: 编码时长较短，视频质量差一些（硬编模式下对应 H264 的 baseline profile）
 * ENCODE_PROFILE_BALANCE  
-均衡档次: cpu消耗与视频质量较为均衡（硬编模式下对应 H264 的 main profile）
+均衡档次: 编码时长与视频质量较为均衡（硬编模式下对应 H264 的 main profile）
 * ENCODE_PROFILE_HIGH_PERFORMANCE  
-高性能档次: cpu资源占用较高，画面质量最佳（硬编模式下对应 H264 的 high profile）  
+高性能档次: 编码时长较高，画面质量最佳（硬编模式下对应 H264 的 high profile）  
 
 NOTE: 
 * 编码档次可以根据手机实际配置进行选择，低端手机可以选择低功耗模式，高端手机可以选择高性能模式。   
