@@ -44,8 +44,7 @@ public class DrawTextParams {
     }
 ```  
 
-### 2.2  
-Demo 关键类说明  
+### 2.2  Demo 关键类说明  
 * `SectionSeekLayout`  片段编辑时区域选择的交互UI,可滑动选择起始时间、结束时间和片段长度，提供选择的回调接口  
 * `StickerAdapter`  贴图列表适配器  
 * `ColorPicker` 字幕颜色选择器  
