@@ -9,6 +9,7 @@
 * [[自定义滤镜|https://github.com/ksvc/KSYStreamer_Android/wiki/Video_Filter]]
 * [[包容量|SDKSize]]
 * [[变声变调|https://github.com/ksvc/KSYStreamer_Android/wiki/Audio_Filter]]
+* [[产出内容|https://github.com/ksvc/KSYMediaEditorKit_Android/wiki/content]] 
 
 ### 1.2 本地文件导入
 * [[单个文件|https://github.com/ksvc/KSYMediaEditorKit_Android/wiki/single_file_import]]  
@@ -43,7 +44,6 @@
 * [[开始停止合成|https://github.com/ksvc/KSYMediaEditorKit_Android/wiki/start_and_stop_compose]]
 
 ### 1.6 上传  
-* [[产出内容|https://github.com/ksvc/KSYMediaEditorKit_Android/wiki/content_upload]] 
 * [[上传|https://github.com/ksvc/KSYMediaEditorKit_Android/wiki/upload]] 
 
 ### 1.6 播放
