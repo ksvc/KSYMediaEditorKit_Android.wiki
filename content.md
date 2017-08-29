@@ -67,29 +67,25 @@ boolean startRecord(String recordUrl)
 单个导入m3u8的视频时，通过KSYRemuxKit将m3u8的视频转为mp4，开始转码时需要设置mp4文件路径，该路径即为转码后文件路径  
 示例代码
 ```  java
- KSYRemuxKit ksyRemuxKit = new KSYRemuxKit();
-                                        ksyRemuxKit.setOnInfoListener(new KSYRemuxKit.OnInfoListener() {
-                                            @Override
-                                            public void onInfo(KSYRemuxKit ksyRemuxKit, int type, String msg) {
-                                                if (type == KSYRemuxKit.INFO_PUBLISHER_STOPPED) {
-                                                    ksyRemuxKit.release();
-                                                    dialog.dismiss();
-                                                    EditActivity.startActivity(ConfigActivity.this, Environment
-                                                            .getExternalStorageDirectory() + "/newRemux" +
-                                                            ".mp4");
-                                                }
-                                            }
-                                        });
-                                        ksyRemuxKit.setOnErrorListener(new KSYRemuxKit.OnErrorListener() {
-                                            @Override
-                                            public void onError(KSYRemuxKit ksyRemuxKit, int type, long msg) {
-                                                ksyRemuxKit.release();
-                                                dialog.dismiss();
-                                                Toast.makeText(ConfigActivity.this, "Remux m3u8 " +
-                                                        "failed", Toast.LENGTH_SHORT).show();
-                                            }
-                                        });
-                                        ksyRemuxKit.start(path, Environment
-                                                .getExternalStorageDirectory() + "/newRemux" +
-                                                ".mp4");
+     KSYRemuxKit ksyRemuxKit = new KSYRemuxKit();
+     ksyRemuxKit.setOnInfoListener(new KSYRemuxKit.OnInfoListener() {
+           @Override
+           public void onInfo(KSYRemuxKit ksyRemuxKit, int type, String msg) {
+                if (type == KSYRemuxKit.INFO_PUBLISHER_STOPPED) {
+                          ksyRemuxKit.release();
+                          dialog.dismiss();
+                          EditActivity.startActivity(ConfigActivity.this, Environment
+                                  .getExternalStorageDirectory() + "/newRemux" + ".mp4");
+                                  }
+                           }
+                  });
+                  ksyRemuxKit.setOnErrorListener(new KSYRemuxKit.OnErrorListener() {
+                        @Override
+                        public void onError(KSYRemuxKit ksyRemuxKit, int type, long msg) {
+                                ksyRemuxKit.release();
+                                dialog.dismiss();
+                                Toast.makeText(ConfigActivity.this, "Remux m3u8 " + "failed", Toast.LENGTH_SHORT).show();
+                         }
+                   });
+                  ksyRemuxKit.start(path, Environment.getExternalStorageDirectory() + "/newRemux" + ".mp4");
 ```  
