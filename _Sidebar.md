@@ -27,6 +27,7 @@
 
 ### 1.4 编辑
 * [[初始化参数配置|https://github.com/ksvc/KSYMediaEditorKit_Android/wiki/Edit_Confi_Params]]  
+* [[状态和错误回调|https://github.com/ksvc/KSYMediaEditorKit_Android/wiki/edit_error&info_listener]]  
 * [[编辑开始和停止|https://github.com/ksvc/KSYMediaEditorKit_Android/wiki/Edit_Start&Stop]] 
 * [[视频裁剪|https://github.com/ksvc/KSYMediaEditorKit_Android/wiki/video_range]]
 * [[视频画布裁剪|https://github.com/ksvc/KSYMediaEditorKit_Android/wiki/Video_Crop]]
