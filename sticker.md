@@ -200,6 +200,21 @@ mKSYStickerView.updateStickerInfo(index, start, end - start);
 //暂停播放后，seek后，更新预览贴纸的显示
 mKSYEdit.updateStickerDraw()
 ```  
+### 3.4.5 更新当前字幕贴纸文字内容
+mKSYStickerView.setCurrentText(text)
+``` java 
+         String text = editable.toString().trim();
+            if (!mKSYStickerView.setCurrentText(text)) {
+                //返回false，当前并无被选中的字幕
+                Toast.makeText(EditActivity.this, "请先选择字幕类型", Toast.LENGTH_SHORT).show();
+            }
+``` 
+
+### 3.4.6 更新当前字幕贴纸文字颜色  
+``` java 
+  //只有字幕贴纸该设置才会生效
+        mKSYStickerView.setCurrentTextColor(newColor);
+``` 
 
 ### 3.5 部分demo接口说明  
 `StickerAdapter.OnStickerItemClick` 贴纸选择区域某个贴纸被选择  
