@@ -223,6 +223,17 @@ mKSYStickerView.setCurrentText(text)
 ``` 
 
 ### 3.5 动态贴纸  
+若使用动态贴纸功能，需要添加动态贴纸对于fresco的依赖，同时对freso进行初始化
+``` java
+    // 初始化fresco库，用来支持动态贴纸功能，若不使用，可以不调用
+    Fresco.initialize(this);
+```
+``` gradle
+    //动态贴纸依赖库，若不使用，使用provided
+    compile 'com.facebook.fresco:fresco:1.4.0'
+    compile 'com.facebook.fresco:animated-gif:1.4.0'
+    compile 'com.facebook.fresco:animated-webp:1.4.0'
+```
 ### 3.5.1 添加动态贴纸
 调用KSYStickerView的addSticker(KSYStickerInfo info, StickerHelpBoxInfo helpInfo)接口用于添加贴纸，示例如下：
 ``` java
@@ -265,7 +276,7 @@ mKSYStickerView.updateStickerInfo(index, start, end - start);
 mKSYEdit.updateStickerDraw()
 ```  
 
-### 3.5 部分demo接口说明  
+### 3.6 部分demo接口说明  
 `StickerAdapter.OnStickerItemClick` 贴纸选择区域某个贴纸被选择  
 `SectionSeekLayout.OnSectionSeekListener` 片段信息变更回调  
 ``` java 
