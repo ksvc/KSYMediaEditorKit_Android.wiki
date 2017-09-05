@@ -5,7 +5,7 @@
 详细参考Demo中EditActivity中的**video range**部分  
 
 ### 1. 设置裁剪区间，并循环预览：
-setEditPreviewRanges(long startTime, long endTime) 
+setEditPreviewRanges(long startTime, long endTime, bool immediately) 
 ```java
 /**
  * 调用此接口时, 需注意:
@@ -14,8 +14,9 @@ setEditPreviewRanges(long startTime, long endTime)
  * 当以上任一条件不满足时设置无效
  * @param startTime 起始播放时间点, 单位为毫秒(MS)
  * @param endTime 结束播放时间点, 单位为毫秒(MS)
+ * @param immediately 裁剪是否在预览立即生效
  */
-public void setEditPreviewRanges(long startTime, long endTime)  
+public void setEditPreviewRanges(long startTime, long endTime, bool immediately)  
 ```
 
 Demo中裁剪视频时长的示例参考以下几个类：
