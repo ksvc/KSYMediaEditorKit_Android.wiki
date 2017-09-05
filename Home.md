@@ -13,10 +13,10 @@
 
 以上，均可通过jcenter依赖：
 ``` gradle
-    compile 'com.ksyun.media:libksysv-java:1.2.2'
-    compile 'com.ksyun.media:libksysv-arm64:1.2.2'
-    compile 'com.ksyun.media:libksysv-armv7a:1.2.2'
-    compile 'com.ksyun.media:libksysv-x86:1.2.2'
+    compile 'com.ksyun.media:libksysv-java:1.3.2'
+    compile 'com.ksyun.media:libksysv-arm64:1.3.2'
+    compile 'com.ksyun.media:libksysv-armv7a:1.3.2'
+    compile 'com.ksyun.media:libksysv-x86:1.3.2'
 ``` 
 - [KS3](https://docs.ksyun.com/read/latest/65/_book/sdk/android.html)上传SDK(必须，可以不用ks3的功能，但是SDK内部集成了ks3的上传逻辑，所以必须依赖ks3关联jar)  
 > 通过jcenter方式依赖ks3的关联jar    
@@ -28,7 +28,7 @@ dependencies {
     compile 'com.ksyun.ks3:ks3androidsdk:1.4.1'
 }
 ```  
-- 动态贴纸相关库(可选)  
+- 录制动态贴纸相关库(可选)  
   demo中只集成了[金山云魔方](https://docs.ksyun.com/read/latest/142/_book/index.html)的动态贴纸，详细集成请移步[AR贴纸](https://github.com/ksvc/KSYMediaEditorKit_Android/wiki/ARFilter)  
 >libkmcfilter.jar  
 >sensearsdk-release.aar  
@@ -37,6 +37,17 @@ dependencies {
 dependencies {
     compile 'com.ksyun.mc:libkmcfilter_sensetime:1.0.4'
     compile 'com.ksyun.mc:SenseTimeAR:1.0
+}
+```   
+- 编辑动态贴纸相关库(可选)  
+  SDK提供编辑合成的动态贴纸功能，若使用该功能，需要compile依赖fresco的相关库，若不使用只需要provided的方式依赖即可
+通过center依赖
+``` gradle
+dependencies {
+    //动态贴纸依赖库，若不使用，使用provided依赖
+    compile 'com.facebook.fresco:fresco:1.4.0'
+    compile 'com.facebook.fresco:animated-gif:1.4.0'
+    compile 'com.facebook.fresco:animated-webp:1.4.0'
 }
 ```   
 
