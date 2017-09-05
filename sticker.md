@@ -5,8 +5,7 @@
 SDK内部当前提供两种形式的贴纸，同时对贴纸提供片段编辑的功能，可以将贴纸添加到视频的任意时间段：
 1. 静态图片贴纸  
 2. 字幕贴纸（包含无背景字幕和气泡(有背景)字幕）
-
->动态图片贴纸正在开发中，敬请期待哦  
+3. 动态贴纸（gif&webp格式）
 
 ### 2. 关键类说明  
 ### 2.1 SDK内部提供相关类
@@ -15,11 +14,16 @@ SDK内部当前提供两种形式的贴纸，同时对贴纸提供片段编辑�
 * `KSYStickerInfo` 贴纸配置信息，包含DrawTextParams(字幕贴纸配置信息)、贴纸背景图、贴纸开始显示时间、贴纸持续时长，贴纸类型  
 ``` java
 public class KSYStickerInfo {
+    public static final int STICKER_TYPE_IMAGE = 1;   //图片贴纸
+    public static final int STICKER_TYPE_TEXT = 2;   //字幕贴纸
+    public static final int STICKER_TYPE_IMAGE_ANIMATE = 4;    //动态贴纸
+
     public DrawTextParams textParams; //字幕贴纸配置信息
     public Bitmap bitmap;  //贴纸的背景图(图片贴纸显示的图片信息或者气泡字幕的背景图)
     public long startTime; //贴纸的开始显示时间 
     public long duration;  //贴纸的持续时间
-    public boolean isText;  //是否是字幕贴纸
+    public boolean stickerType;  //贴纸类型
+    public String animateUrl;  //动态贴纸文件路径
 }
 ```  
 * `DrawTextParams` 字幕贴纸的配置信息，包含字幕内容、画笔、字幕颜色、气泡字幕的有效区域  
@@ -40,7 +44,7 @@ public class DrawTextParams {
    public interface OnStickerStateChanged {
         //index标记被选中的贴纸，text标记是字幕内容(若不为字幕贴纸，则为null)
         void selected(int index, String text);  //某个贴纸被选择
-        void deleted(List<Integer> index, String text); //某个字幕被删除
+        void deleted(List<Integer> index, String text); //某个贴纸被删除
     }
 ```  
 
@@ -94,7 +98,7 @@ public class DrawTextParams {
             info.bitmap = getImageFromAssetsFile(path);  //贴纸背景
             info.startTime = Long.MIN_VALUE;   //贴纸的开始时间，此处为从预览播放开始
             info.duration = mEditKit.getEditDuration();  //贴纸的持续时间，此处为整个预览的时长
-            info.isText = false; //是否是字幕贴纸  
+            info.stickerType = KSYStickerInfo.STICKER_TYPE_IMAGE; //是否是图片贴纸  
             //添加一个贴纸
             int index = mKSYStickerView.addSticker(info, mStickerHelpBoxInfo);
             //选择下一个贴纸时，让上一个贴纸生效（如果之前已选择贴纸）
@@ -105,7 +109,7 @@ public class DrawTextParams {
             mSectionView.startSeek(index);
 ```   
 ### 3.3.1 删除图片贴纸  
-* 删除单个贴纸(图片贴纸和字幕贴纸共用)  
+* 删除单个贴纸(所有贴纸共用)  
 ``` java  
  // 删除贴纸，id为贴纸的唯一标识
 mKSYStickerView.removeSticker(id);
@@ -115,17 +119,18 @@ mKSYStickerView.removeSticker(id);
  mKSYStickerView.removeBitmapStickers();
 ```    
 ### 3.3.2 更新贴纸显示时间  
-(图片贴纸和字幕贴纸共用)  
+(所有贴纸共用)  
 ``` java 
 //id为贴纸的唯一标识, start为贴纸显示开始时间、end - start为贴纸持续时长  
 mKSYStickerView.updateStickerInfo(index, start, end - start);  
 ```   
 ### 3.3.2 更新预览贴纸的显示  
-(图片贴纸和字幕贴纸共用)    
+(所有贴纸共用)    
 ``` java 
 //暂停播放后，seek后，更新预览贴纸的显示
 mKSYEdit.updateStickerDraw()
 ```  
+
 ### 3.4 字幕贴纸  
 ### 3.4.1 添加字幕贴纸  
 
@@ -167,7 +172,7 @@ mKSYEdit.updateStickerDraw()
             params.textParams = textParams;
             params.startTime = Long.MIN_VALUE;
             params.duration = mEditKit.getEditDuration();
-            params.isText = true;  //是否是字幕贴纸
+            params.stickerType = KSYStickerInfo.STICKER_TYPE_TEXT;  //是否是字幕贴纸
 
             int index = mKSYStickerView.addSticker(params, mStickerHelpBoxInfo);
             // 选择下一个字幕时让前一个字幕生效（如果之前已选择一个字幕）
@@ -179,7 +184,7 @@ mKSYEdit.updateStickerDraw()
 ```  
 
 ### 3.4.2 删除字幕贴纸  
-* 删除单个贴纸  
+* 删除单个贴纸（所有贴纸共用）  
 ``` java  
  // 删除贴纸，id为贴纸的唯一标识
 mKSYStickerView.removeSticker(id);
@@ -189,13 +194,14 @@ mKSYStickerView.removeSticker(id);
  mKSYStickerView.removeTextStickers();
 ```    
 ### 3.4.3 更新贴纸显示时间  
+（所有贴纸共用）  
 ``` java 
 //id为贴纸的唯一标识, start为贴纸显示开始时间、end - start为贴纸持续时长  
 mKSYStickerView.updateStickerInfo(index, start, end - start);  
 ```   
 
 ### 3.4.4 更新预览贴纸的显示  
-(图片贴纸和字幕贴纸共用)    
+(所有贴纸共用)    
 ``` java 
 //暂停播放后，seek后，更新预览贴纸的显示
 mKSYEdit.updateStickerDraw()
@@ -215,6 +221,49 @@ mKSYStickerView.setCurrentText(text)
   //只有字幕贴纸该设置才会生效
         mKSYStickerView.setCurrentTextColor(newColor);
 ``` 
+
+### 3.5 动态贴纸  
+### 3.5.1 添加动态贴纸
+调用KSYStickerView的addSticker(KSYStickerInfo info, StickerHelpBoxInfo helpInfo)接口用于添加贴纸，示例如下：
+``` java
+          //进入贴纸编辑状态，需要先暂停预览播放
+            pausePreview();
+            StringBuilder urlInfo = new StringBuilder("assets://AnimatedStickers/gif/1.gif");
+            KSYStickerInfo info = new KSYStickerInfo();
+            initStickerHelpBox();
+
+            info.startTime = Long.MIN_VALUE;
+            info.duration = mEditKit.getEditDuration();
+            info.animateUrl = urlInfo.toString();
+            info.stickerType = KSYStickerInfo.STICKER_TYPE_IMAGE_ANIMATE; //是否是动态贴纸
+            //添加一个贴纸
+            int index = mKSYStickerView.addSticker(info, mStickerHelpBoxInfo);
+            // 选择下一个贴纸时让前一个贴纸生效（如果之前已选择一个贴纸）
+            if (mSectionView.isSeeking()) {
+                mSectionView.calculateRange();
+            }
+            //开始当前贴纸的片段编辑
+            mSectionView.startSeek(index);
+```   
+### 3.3.1 删除动态贴纸  
+* 删除单个贴纸(所有贴纸共用)  
+``` java  
+ // 删除贴纸，id为贴纸的唯一标识
+mKSYStickerView.removeSticker(id);
+```   
+
+### 3.3.2 更新贴纸显示时间  
+(所有贴纸共用)  
+``` java 
+//id为贴纸的唯一标识, start为贴纸显示开始时间、end - start为贴纸持续时长  
+mKSYStickerView.updateStickerInfo(index, start, end - start);  
+```   
+### 3.3.2 更新预览贴纸的显示  
+(所有贴纸共用)    
+``` java 
+//暂停播放后，seek后，更新预览贴纸的显示
+mKSYEdit.updateStickerDraw()
+```  
 
 ### 3.5 部分demo接口说明  
 `StickerAdapter.OnStickerItemClick` 贴纸选择区域某个贴纸被选择  
