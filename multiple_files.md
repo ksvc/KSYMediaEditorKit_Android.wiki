@@ -97,6 +97,7 @@ private KSYMergeKit.OnInfoListener mOnInfoListener = new KSYMergeKit.OnInfoListe
         public void onInfo(int type, String msg) {
             switch (type) {
                 case KSYMergeKit.INFO_MERGE_FINISH:
+                    //转码结束
                     if (mTranscodeDialog != null) {
                         mTranscodeDialog.dismiss();
                         mTranscodeDialog = null;
@@ -104,9 +105,11 @@ private KSYMergeKit.OnInfoListener mOnInfoListener = new KSYMergeKit.OnInfoListe
                     EditActivity.startActivity(ConfigActivity.this, msg);
                     break;
                 case KSYMergeKit.INFO_TRANSCODE_UNSUPPORT:
+                    //不支持当前转码文件的文件格式
                     Log.d(TAG, "onInfo: " + msg);
                     break;
                 case KSYMergeKit.INFO_TRANSCODE_STOPBYUSERS:
+                    //转码过程中被手动停止
                     if (mTranscodeDialog != null) {
                         mTranscodeDialog.dismiss();
                         mTranscodeDialog = null;
