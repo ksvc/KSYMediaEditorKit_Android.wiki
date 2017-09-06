@@ -86,9 +86,9 @@ KSYMergeKit类中提供以下两种回调接口
 |------------------|:----------:|-------------------|-------------------|
 |INFO_TRANSCODE_UNSUPPORT |1|不支持文件格式||
 |INFO_TRANSCODE_STOPBYUSERS |2|用户终止转码||
-|ERROR_TRANSCODE_FAILED |-1|转码失败|失败原因码|
+|ERROR_TRANSCODE_FAILED |-1|转码失败|失败原因错误码|
 |INFO_MERGE_FINISH |100|合成结束|合成后文件路径，一般为start时传入的文件路径|
-|ERROR_MERGE_FAILED|-100|合成失败| 失败原因码|
+|ERROR_MERGE_FAILED|-100|合成失败| 失败原因错误码|
 |ERROR_MERGE_EMPTY|-101|合成文件为空|导入文件均不支持转码时触发此回调|
 
 ```java
