@@ -132,7 +132,7 @@ APP尽量提前获取SDK鉴权串，以下两个时节可以向自己的APP Serv
             String authInfo = data.getString("Authorization");
             String date = data.getString("x-amz-date");
             //初始化鉴权信息
-            AuthInfoManager.getInstance().setAuthInfo(getApplicationContext(), authInfo, date);
+            AuthInfoManager.getInstance().setAuthInfo(authInfo, date);
             //添加鉴权结果回调接口(不是必须)
             AuthInfoManager.getInstance().addAuthResultListener(mCheckAuthResultListener);
             //开始向KSYServer申请鉴权(不是必须，SDK内部在合成前也会检查鉴权)，此处为异步任务
