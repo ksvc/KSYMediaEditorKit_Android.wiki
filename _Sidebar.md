@@ -38,6 +38,7 @@
 * [[变速|https://github.com/ksvc/KSYMediaEditorKit_Android/wiki/speed_change]]  
 * [[音频裁剪|https://github.com/ksvc/KSYMediaEditorKit_Android/wiki/audio_range]]  
 * [[水印|https://github.com/ksvc/KSYMediaEditorKit_Android/wiki/edit_watermark]]  
+* [[片头片尾|https://github.com/ksvc/KSYMediaEditorKit_Android/wiki/add_title_tail]]  
 
 ### 1.5 合成
 * [[合成参数设置|https://github.com/ksvc/KSYMediaEditorKit_Android/wiki/compose]]
