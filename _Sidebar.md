@@ -24,7 +24,7 @@
 * [[曝光度调节|https://github.com/ksvc/KSYMediaEditorKit_Android/wiki/exposure]]  
 * [[手动对焦变焦|https://github.com/ksvc/KSYStreamer_Android/wiki/AutoFocus&Zoom]]  
 * [[音频降噪|https://github.com/ksvc/KSYStreamer_Android/wiki/Audio_NoiseSuppression]] 
-* [[变速|https://github.com/ksvc/KSYMediaEditorKit_Android/wiki/record_speed]]
+* [[变速录制|https://github.com/ksvc/KSYMediaEditorKit_Android/wiki/record_speed]]
 
 ### 1.4 编辑
 * [[初始化参数配置|https://github.com/ksvc/KSYMediaEditorKit_Android/wiki/Edit_Confi_Params]]  
