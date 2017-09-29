@@ -1,23 +1,13 @@
 ## SDK鉴权
-使用[KSYMediaEditorKit][KSYMediaEditorKit]前，需要对SDK进去授权。授权未通过，会导致合成失败。
+使用[KSYMediaEditorKit][KSYMediaEditorKit]前，需要对SDK进去授权。授权未通过，会导致多段导入、合成等功能无效。 
 
-### 一. 鉴权类型
-AuthInfoManager 单例完成了鉴权信息的初始化，该示例支持两种初始化方法。
+SDK鉴权包含两种类型：
+* 联网鉴权
+* 离线鉴权
 
-如果两个初始化都调用了，优先使用离线鉴权信息进行SDK鉴权。
+### 一. 鉴权类型介绍
 
-#### 1.1 联网授权
-```
-    /**
-     * set AuthInfoManager  initial information<br/>
-     * get Authorization from AppServer, do not store AccessKey&SecretKey in app code.
-     *
-     * @param auth    Authorization
-     * @param date    x-amz-date
-     */
-    public void setAuthInfo(String auth, String date);
-```
-联网鉴权依赖开发者基于自己的AccessKey和SecretKey，计算出鉴权串，计算过程在服务器端完成。
+### 1 联网授权
 
 **联网鉴权的优点：**
 1. 快速，无需联系商务，自主注册开发者帐号即能获取到鉴权串计算依赖的信息；
@@ -28,26 +18,75 @@ AuthInfoManager 单例完成了鉴权信息的初始化，该示例支持两种�
 1. 不能在无网情况下使用短视频SDK。
 1. 集成成本高，需要搭建server提供鉴权串计算接口；
 
-#### 1.2 离线鉴权
-> [v0.8.2版本](https://github.com/ksvc/KSYMediaEditorKit_Android/releases/tag/v_0.8.2)后支持离线鉴权
-```
- /**
-     * set token information for AuthInfoManager 
-     * @param token
-     */
-    public void setAuthInfo(String token);
-```
+#### 1.1 联网鉴权步骤：
+1. App向AppServer请求鉴权信息  
+2. AppServer根据开发者基于自己的AccessKey和SecretKey计算出健全串，返回给App侧 
+3. App将服务端返回的"Authorization"、"x-amz-date"通过SDK接口[setAuthInfo](https://ksvc.github.io/KSYMediaEditorKit_Android/docs/reference/com/ksyun/media/shortvideo/utils/AuthInfoManager.html#setAuthInfo(java.lang.String,%20java.lang.String))设置给SDK  
+4. 调用SDK接口[checkAuth](https://ksvc.github.io/KSYMediaEditorKit_Android/docs/reference/com/ksyun/media/shortvideo/utils/AuthInfoManager.html#checkAuth())触发鉴权  
+
+#### 1.2 鉴权结果查询
+1. 在调用接口[checkAuth](https://ksvc.github.io/KSYMediaEditorKit_Android/docs/reference/com/ksyun/media/shortvideo/utils/AuthInfoManager.html#checkAuth())触发鉴权前，可以通过接口[addAuthResultListener](https://ksvc.github.io/KSYMediaEditorKit_Android/docs/reference/com/ksyun/media/shortvideo/utils/AuthInfoManager.html#addAuthResultListener(com.ksyun.media.shortvideo.utils.AuthInfoManager.CheckAuthResultListener))设置[AuthInfoManager.CheckAuthResultListener](https://ksvc.github.io/KSYMediaEditorKit_Android/docs/reference/com/ksyun/media/shortvideo/utils/AuthInfoManager.CheckAuthResultListener.html)鉴权回调  
+2. 在鉴权回调中通过接口[getAuthState](https://ksvc.github.io/KSYMediaEditorKit_Android/docs/reference/com/ksyun/media/shortvideo/utils/AuthInfoManager.html#getAuthState())来获取鉴权结果  
+
+#### 2 离线鉴权  
 离线鉴权输入的token是一个常量字符串，在APP代码里面写死即可一直使用。
+
+ [v0.8.2版本](https://github.com/ksvc/KSYMediaEditorKit_Android/releases/tag/v_0.8.2)后支持离线鉴权  
+*  [v0.8.2版本](https://github.com/ksvc/KSYMediaEditorKit_Android/releases/tag/v_0.8.2)~[v1.3.2版本](https://github.com/ksvc/KSYMediaEditorKit_Android/releases/tag/v1.3.2)为离线鉴权v1.0版本  
+*  [v1.4.2版本](https://github.com/ksvc/KSYMediaEditorKit_Android/releases/tag/v1.4.2)为离线鉴权v2.0版本  
+> 离线鉴权v1.0版本签发的token可以在离线鉴权v2.0版本上运行，反过来，离线鉴权v2.0签发的token不能在离线鉴权v1.0版本上运行  
 
 **离线鉴权的优点：**
 1. 使用短视频SDK无需联网请求，短视频SDK功能不会出现不可用的情况；
-1. 手机无网情况下也能使用短视频SDK；
-1. 集成简单，不需要再搭建server计算；
+2. 手机无网情况下也能使用短视频SDK；
+3. 集成简单，不需要再搭建server计算；
 
 **离线鉴权的缺点：**
 1. 未开发给普通开发者，需要通过金山云商务接入；
-1. 当前只开放给部分商务客户使用；
+2. 当前只开放给部分商务客户使用；
 
+#### 2.1 联网鉴权步骤：
+1. 向SDK设置鉴权token  
+2. 通过接口[checkAuth](https://ksvc.github.io/KSYMediaEditorKit_Android/docs/reference/com/ksyun/media/shortvideo/utils/AuthInfoManager.html#checkAuth())触发鉴权 
+
+#### 2.2 鉴权结果查询  
+在触发鉴权后可直接通过接口[getAuthState](https://ksvc.github.io/KSYMediaEditorKit_Android/docs/reference/com/ksyun/media/shortvideo/utils/AuthInfoManager.html#getAuthState())来获取鉴权结果 
+
+### 相关接口说明  
+1. 联网鉴权设置鉴权信息接口
+```
+    /**
+     * @param auth    Authorization
+     * @param date    x-amz-date
+     */
+    public void setAuthInfo(String auth, String date);
+```
+2. 离线鉴权设置鉴权信息接口
+```
+    public void setAuthInfo(String token);
+```
+3. 触发鉴权
+```
+    public void checkAuth()
+```
+4. 设置鉴权结果回调（联网鉴权异步使用）  
+```
+    //添加鉴权结果回调
+    public void addAuthResultListener(CheckAuthResultListener resultListener)
+    //AuthInfoManger为单例，若设置了回调，在窗口退出前或者回调结束后，必须将回调remove
+    public void removeAllAuthListeners()
+```
+
+5. 鉴权结果查询  
+```
+    //返回鉴权成功还是失败  
+    public boolean getAuthState()
+    //获取鉴权过期时间，离线鉴权使用
+    public String getAuthExpiredData()
+    //获取完整的鉴权结果信息，包含鉴权状态，鉴权过期时间
+    public AuthInfo getAuthInfo()
+```
+> App侧相关示例代码参考[ShortVideoActivity](https://github.com/ksvc/KSYMediaEditorKit_Android/blob/master/demo/app/src/main/java/com/ksyun/media/shortvideo/demo/ShortVideoActivity.java)
 
 ### 二. 联网鉴权使用指南
 #### 2.1 成为开发者
