@@ -52,7 +52,7 @@ SDK鉴权包含两种类型：
 #### 2.2 鉴权结果查询  
 在触发鉴权后可直接通过接口[getAuthState](https://ksvc.github.io/KSYMediaEditorKit_Android/docs/reference/com/ksyun/media/shortvideo/utils/AuthInfoManager.html#getAuthState())来获取鉴权结果 
 
-### 相关接口说明  
+### 二、相关接口说明  
 1. 联网鉴权设置鉴权信息接口
 ```
     /**
@@ -88,22 +88,22 @@ SDK鉴权包含两种类型：
 ```
 > App侧相关示例代码参考[ShortVideoActivity](https://github.com/ksvc/KSYMediaEditorKit_Android/blob/master/demo/app/src/main/java/com/ksyun/media/shortvideo/demo/ShortVideoActivity.java)
 
-### 二. 联网鉴权使用指南
-#### 2.1 成为开发者
+### 三. 联网鉴权使用指南
+#### 3.1 成为开发者
 开发者使用[KSYMediaEditorKit][KSYMediaEditorKit]需要在金山云注册成为开发者，请在[金山云官网][ksyun]开通帐号，获取开发者角色的ak/sk信息。
 
 成为[金山云][ksyun]的开发者，并不需要付费。如何获取ak/sk，请见[ak/sk获取说明wiki](https://github.com/ksvc/KSYMediaEditorKit_Android/wiki/aksk)。
 
 >使用[KSYMediaEditorKit短视频编辑SDK][KSYMediaEditorKit]是免费的，可以免费集成至自己的商业产品中。
 
-#### 2.2 产生SDK鉴权串
+#### 3.2 产生SDK鉴权串
 APP尽量提前获取SDK鉴权串，以下两个时节可以向自己的APP Server请求SDK鉴权串（其他时机也可以）：
 * APP初始化时，下发SDK鉴权串
 * 当用户跳转到短视频页面时，向APP Server请求SDK鉴权串
 
 产生SDK鉴权串，需要开发者服务自己产生。产生逻辑和直播推流URL鉴权、播放URL鉴权逻辑类似（逻辑类似，实现场景可以参考）。
 
-#### 2.3 服务器生成鉴权串示例代码
+#### 3.3 服务器生成鉴权串示例代码
 计算SDK鉴权串，需要三个参数：
 * 开发者ak
 * 开发者sk
@@ -127,7 +127,7 @@ APP尽量提前获取SDK鉴权串，以下两个时节可以向自己的APP Serv
 
 >包名可以出现在SDK鉴权串请求中，或者根据业务从服务器中初始化
 
-##### 2.3.1 鉴权服务返回
+##### 3.3.1 鉴权服务返回
 [KSYMediaEditorKit][KSYMediaEditorKit]初始化SDK依赖的字段包括：
 * Authorization
 * x-amz-date
@@ -149,7 +149,7 @@ APP尽量提前获取SDK鉴权串，以下两个时节可以向自己的APP Serv
 1. DATA/RetCode/RetMsg 字段是业务层传输风格，不是必须项
 2. SDK鉴权初始化依赖Authorization、x-amz-date
 
-##### 2.3.2 客户端初始化
+##### 3.3.2 客户端初始化
 * APP首先向自己的服务发起鉴权请求，获取到的HTTP response data
 ``` java
      //开启异步任务，向AppServer请求鉴权信息, AUTH_SERVER_URI为你的AppServer地址
@@ -190,7 +190,7 @@ APP尽量提前获取SDK鉴权串，以下两个时节可以向自己的APP Serv
 
 将token以常量字符串方式存储于APP代码中，在初始化[KSYMediaEditorKit][KSYMediaEditorKit]传入即可。
 
-> 每个token只对当前包名有效，其他人逆向拿到token也没有用处。可以直接存储于java代码中。
+> 每个token只对当前包名有效，其他人逆向拿到token也没有用处。可以直接存储于java代码中，也可以打包在资源文件中
 
 [ksyun]:https://www.ksyun.com/
 [KSYMediaEditorKit]:https://github.com/ksvc/KSYMediaEditorKit_Android
