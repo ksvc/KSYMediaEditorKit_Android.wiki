@@ -45,7 +45,7 @@ SDK鉴权包含两种类型：
 1. 未开发给普通开发者，需要通过金山云商务接入；
 2. 当前只开放给部分商务客户使用；
 
-#### 2.1 联网鉴权步骤：
+#### 2.1 离线鉴权步骤：
 1. 向SDK设置鉴权token  
 2. 通过接口[checkAuth](https://ksvc.github.io/KSYMediaEditorKit_Android/docs/reference/com/ksyun/media/shortvideo/utils/AuthInfoManager.html#checkAuth())触发鉴权 
 
