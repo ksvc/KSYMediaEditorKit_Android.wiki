@@ -28,6 +28,7 @@
 * [[音频降噪|https://github.com/ksvc/KSYStreamer_Android/wiki/Audio_NoiseSuppression]] 
 * [[变速录制|https://github.com/ksvc/KSYMediaEditorKit_Android/wiki/record_speed]]
 * [[涂鸦|https://github.com/ksvc/KSYMediaEditorKit_Android/wiki/scrawl]]
+* [[MV|https://github.com/ksvc/KSYMediaEditorKit_Android/wiki/mv]]
 
 ### 1.4 编辑
 * [[初始化参数配置|https://github.com/ksvc/KSYMediaEditorKit_Android/wiki/Edit_Confi_Params]]  
