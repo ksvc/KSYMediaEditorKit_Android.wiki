@@ -27,6 +27,7 @@
 * [[手动对焦变焦|https://github.com/ksvc/KSYStreamer_Android/wiki/AutoFocus&Zoom]]  
 * [[音频降噪|https://github.com/ksvc/KSYStreamer_Android/wiki/Audio_NoiseSuppression]] 
 * [[变速录制|https://github.com/ksvc/KSYMediaEditorKit_Android/wiki/record_speed]]
+* [[涂鸦|https://github.com/ksvc/KSYMediaEditorKit_Android/wiki/scrawl]]
 
 ### 1.4 编辑
 * [[初始化参数配置|https://github.com/ksvc/KSYMediaEditorKit_Android/wiki/Edit_Confi_Params]]  
@@ -41,6 +42,7 @@
 * [[音频裁剪|https://github.com/ksvc/KSYMediaEditorKit_Android/wiki/audio_range]]  
 * [[水印|https://github.com/ksvc/KSYMediaEditorKit_Android/wiki/edit_watermark]]  
 * [[片头片尾|https://github.com/ksvc/KSYMediaEditorKit_Android/wiki/add_title_tail]]  
+* [[涂鸦|https://github.com/ksvc/KSYMediaEditorKit_Android/wiki/scrawl]]
 
 ### 1.5 合成
 * [[合成参数设置|https://github.com/ksvc/KSYMediaEditorKit_Android/wiki/compose]]
