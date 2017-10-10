@@ -72,7 +72,7 @@ SDK提供了两种种构建MV的方式：
     public String getMVConfigString(String configPath)
 ```
 ### 2.3 使MV生效 
-传入有效的 KSYMVInfo信息，即可启动对应的mv特效，
+传入有效的 KSYMVInfo信息，即可启动对应的mv特效   
 接口传入null即可使mv无效，即关闭mv特效
 ```java
 /**
