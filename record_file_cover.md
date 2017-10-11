@@ -6,6 +6,7 @@ http://ksvc.github.io/KSYStreamer_Android/docs/reference/com/ksyun/media/streame
 ### 接口使用说明  
 1. 通过接口requestScreenShot触发视频截图  
 2. 截图接口为异步，通过GLRender.ScreenShotListener来拿到截取后的图片
+
 ```java
  /**
      * 根据设置的录制分辨率来截取图片
@@ -24,9 +25,10 @@ http://ksvc.github.io/KSYStreamer_Android/docs/reference/com/ksyun/media/streame
     public interface ScreenShotListener {
         void onBitmapAvailable(Bitmap bitmap);
     }
-```java
+```
 
 ### 示例代码
+
 ```java
      mRecordKit.requestScreenShot(new GLRender.ScreenShotListener() {
             @Override
