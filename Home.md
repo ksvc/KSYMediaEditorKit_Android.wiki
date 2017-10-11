@@ -1,4 +1,7 @@
-# 金山云短视频编辑SDK主页
+# 金山云短视频编辑SDK主页  
+[目录](#index)
+
+
 ## 1. 集成说明 
 - 短视频相关jar&so(必选)   
  **jar**
@@ -51,7 +54,7 @@ dependencies {
 }
 ```   
 
-## 2. 架构说明
+## 2. 架构说明{#index}
 <img src="https://raw.githubusercontent.com/wiki/ksvc/KSYMediaEditorKit_Android/images/shortVideo.png" width = "708" height = "499.5" alt="图片名称" align=center />
 
 ## 3. 关键类说明  
