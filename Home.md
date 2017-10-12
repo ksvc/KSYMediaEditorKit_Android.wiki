@@ -37,7 +37,7 @@ dependencies {
 ``` gradle
 dependencies {
     compile 'com.ksyun.mc:libkmcfilter_sensetime:1.0.5'
-    compile 'com.ksyun.mc:SenseTimeAR:1.0
+    compile 'com.ksyun.mc:SenseTimeAR:1.0.4'
 }
 ```   
 - 编辑动态贴纸相关库(可选)  
