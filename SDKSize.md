@@ -8,6 +8,7 @@
 |本地资源|贴纸|533KB|可选|
 |本地资源|美颜|1.82M|可选|
 |AR贴纸|libkmcfilter.jar(魔方SDK) <br>sensearsdk-release.aar(厂商SDK)|79KB libkmcfilter.jar<br><br> sensearsdk-release.aar<br> 3.3MB（仅含armeabi-v7a平台) <br>7.9MB  (全平台) |可选|
+|本地资源|MV|1.2M|可选|
 
 ### 1. 功能说明
 [KSYMediaEditorKit短视频SDK][KSYMediaEditorKit]内部集成了[直播SDK][ksylive]。[直播SDK][ksylive]提供了录制等底层多媒体处理能力。
