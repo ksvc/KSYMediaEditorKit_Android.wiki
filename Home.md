@@ -14,10 +14,10 @@
 
 以上，均可通过jcenter依赖：
 ``` gradle
-    compile 'com.ksyun.media:libksysv-java:1.4.2'
-    compile 'com.ksyun.media:libksysv-arm64:1.4.2'
-    compile 'com.ksyun.media:libksysv-armv7a:1.4.2'
-    compile 'com.ksyun.media:libksysv-x86:1.4.2'
+    compile 'com.ksyun.media:libksysv-java:1.5.3'
+    compile 'com.ksyun.media:libksysv-arm64:1.5.3'
+    compile 'com.ksyun.media:libksysv-armv7a:1.5.3'
+    compile 'com.ksyun.media:libksysv-x86:1.5.3'
 ``` 
 - [KS3](https://docs.ksyun.com/read/latest/65/_book/sdk/android.html)上传SDK(必须，可以不用ks3的功能，但是SDK内部集成了ks3的上传逻辑，所以必须依赖ks3关联jar)  
 > 通过jcenter方式依赖ks3的关联jar    
@@ -51,6 +51,11 @@ dependencies {
     compile 'com.facebook.fresco:animated-webp:1.4.0'
 }
 ```   
+- 涂鸦相关依赖(可选)    
+  Demo中演示了如何使用画笔来完成录制和编辑时的涂鸦功能，演示使用了第三方开源库[PaintView](https://github.com/LiuHongtao/PaintView),若也想使用该库，则需要添加依赖,您也可以自己编写paint或者使用其它的开源库
+dependencies {
+    compile 'com.lht:paintview:1.17'
+}
 
 ## 2. 架构说明
 <img src="https://raw.githubusercontent.com/wiki/ksvc/KSYMediaEditorKit_Android/images/shortVideo.png" width = "708" height = "499.5" alt="图片名称" align=center />
