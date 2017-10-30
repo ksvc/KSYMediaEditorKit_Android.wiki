@@ -128,6 +128,6 @@ dependencies {
 <img src="https://raw.githubusercontent.com/wiki/ksvc/KSYMediaEditorKit_Android/images/shortvideo_moreinfo.png" width = "742" height = "1451" alt="图片名称" align=center />  
 
 ## 5. 功能点详细说明
-- SDK鉴权（TODO）
+- [SDK鉴权](https://github.com/ksvc/KSYMediaEditorKit_Android/wiki/SDKAuth)
 - [状态和错误回调](https://github.com/ksvc/KSYMediaEditorKit_Android/wiki/Info&Error_Listener)
 - [KS3Client](https://docs.ksyun.com/read/latest/65/_book/sdk/android.html)
