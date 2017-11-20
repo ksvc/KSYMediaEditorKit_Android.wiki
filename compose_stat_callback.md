@@ -64,7 +64,7 @@ KSYEditKit类中提供以下两种回调接口
 |        名称    	 |       数值      |       含义      |     msgs      |
 |------------------|:----------:|-------------------|-------------------|
 |SHORTVIDEO_ERROR_SDK_AUTHFAILED|-1|SDK鉴权失败，无法合成|N/A|
-|SHORTVIDEO_ERROR_UPLOAD_PARAMS_ERROR|-2|App传入上传参数错误，无法上传|N/A|
+|SHORTVIDEO_ERROR_UPLOAD_PARAMS_ERROR|-2|App传入上传参数错误，无法上传，若不想触发自动上传，可忽略此错误|N/A|
 |SHORTVIDEO_ERROR_UPLOAD_KS3_TOKEN_ERROR|-3|KS3鉴权失败，上传失败|N/A|
 |SHORTVIDEO_ERROR_COMPOSE_FAILED_UNKNOWN|-4000|文件合成未知错误|N/A|
 |SHORTVIDEO_ERROR_COMPOSE_FILE_OPEN_FAILED|-4001|文件合成生成文件失败|N/A|
