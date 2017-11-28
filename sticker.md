@@ -234,6 +234,7 @@ mKSYStickerView.setCurrentText(text)
     compile 'com.facebook.fresco:animated-gif:1.4.0'
     compile 'com.facebook.fresco:animated-webp:1.4.0'
 ```
+
 ### 3.5.1 添加动态贴纸
 调用KSYStickerView的addSticker(KSYStickerInfo info, StickerHelpBoxInfo helpInfo)接口用于添加贴纸，示例如下：
 ``` java
@@ -256,6 +257,10 @@ mKSYStickerView.setCurrentText(text)
             //开始当前贴纸的片段编辑
             mSectionView.startSeek(index);
 ```   
+> 若导入SD卡的贴纸需要添加前缀在文件路径基础上添加前缀"file://"，例如在sdcard根目录下文件名为1.gif的文件，路径应该如下设置：
+``` java
+info.animateUrl = "file:///sdcard/1.gif";
+``` 
 ### 3.3.1 删除动态贴纸  
 * 删除单个贴纸(所有贴纸共用)  
 ``` java  
