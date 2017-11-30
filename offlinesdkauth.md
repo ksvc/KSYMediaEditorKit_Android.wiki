@@ -10,7 +10,7 @@
     public void checkAuth()
 ```
 ### 2. 测试token
-以下token颁布了一个月有效期的token，可以用于功能评估。
+以下token颁布了一个月有效期的token(当前有效期到2017.11.30)，可以用于功能评估。
 ```
 PZW9NKlViw9MG5i9jTjfyROMO4Dp3ymy5BK71UIgg3+avfS9GPoplkD2Jy43uG8iqHn+/adpMNC4nsTpjzP5KhW/sQyAIGOcxrwpR25VIjC/EzY7OHLBKtK2Bm61hSopW3apQfxoVn7mV69+GAv9I8rbr49QraGQdBfOl3cCYq4=gPpGahJUP9bHh/jgxP6zWhohE4vJH5wuvquC6MN3HLB5+nfWm2odhq3e7kirx0lL0E0YPmqOJd+xvrKgrAeSBHIgak2Gn+309tSsXKkzeqycajam8l4ZLArhIUWp5g6dD9XJhHIyeHFcy5pQEDYyF7hXiAHM11sfEa7VnyDyTPQ=
 ```
