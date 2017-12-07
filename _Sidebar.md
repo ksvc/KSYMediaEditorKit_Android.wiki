@@ -33,8 +33,8 @@
 ### 1.4 预编辑
 * [[转场|https://github.com/ksvc/KSYMediaEditorKit_Android/wiki/transition]]
    * [[接口说明|https://github.com/ksvc/KSYMediaEditorKit_Android/wiki/transition_interface]]
-   * [[状态和错误|http回调s://github.com/ksvc/KSYMediaEditorKit_Android/wiki/transition_info&error]]
-   * [[使用示例说明|http回调s://github.com/ksvc/KSYMediaEditorKit_Android/wiki/transition_demo]]
+   * [[状态和错误|https://github.com/ksvc/KSYMediaEditorKit_Android/wiki/transition_info&error]]
+   * [[使用示例说明|https://github.com/ksvc/KSYMediaEditorKit_Android/wiki/transition_demo]]
   
 ### 1.5 编辑
 * [[初始化参数配置|https://github.com/ksvc/KSYMediaEditorKit_Android/wiki/Edit_Confi_Params]]  
