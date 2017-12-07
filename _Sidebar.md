@@ -30,7 +30,10 @@
 * [[涂鸦|https://github.com/ksvc/KSYMediaEditorKit_Android/wiki/scrawl]]
 * [[MV|https://github.com/ksvc/KSYMediaEditorKit_Android/wiki/mv]]
 
-### 1.4 编辑
+### 1.4 预编辑
+* [[转场|https://github.com/ksvc/KSYMediaEditorKit_Android/wiki/transition]]
+  
+### 1.5 编辑
 * [[初始化参数配置|https://github.com/ksvc/KSYMediaEditorKit_Android/wiki/Edit_Confi_Params]]  
 * [[状态和错误回调|https://github.com/ksvc/KSYMediaEditorKit_Android/wiki/edit_error&info_listener]]  
 * [[编辑开始和停止|https://github.com/ksvc/KSYMediaEditorKit_Android/wiki/Edit_Start&Stop]] 
@@ -45,15 +48,15 @@
 * [[片头片尾|https://github.com/ksvc/KSYMediaEditorKit_Android/wiki/add_title_tail]]  
 * [[涂鸦|https://github.com/ksvc/KSYMediaEditorKit_Android/wiki/scrawl]]
 
-### 1.5 合成
+### 1.6 合成
 * [[合成参数设置|https://github.com/ksvc/KSYMediaEditorKit_Android/wiki/compose]]
 * [[状态和错误回调|https://github.com/ksvc/KSYMediaEditorKit_Android/wiki/compose_stat_callback]]  
 * [[开始停止合成|https://github.com/ksvc/KSYMediaEditorKit_Android/wiki/start_and_stop_compose]]
 
-### 1.6 上传  
+### 1.7 上传  
 * [[上传|https://github.com/ksvc/KSYMediaEditorKit_Android/wiki/upload]] 
 
-### 1.6 播放
+### 1.8 播放
 * [[播放|https://github.com/ksvc/KSYMediaEditorKit_Android/wiki/player]] 
 
 ## 2. 进阶功能说明
