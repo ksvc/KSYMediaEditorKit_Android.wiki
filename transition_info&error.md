@@ -1,4 +1,4 @@
-### 二、状态和错误回调
+### 转场状态和错误回调
 KSYMultiEditKit类中提供以下两种回调接口 
 - OnInfoListener 包含编辑和合成过程中状态变更事件回调，状态码为正数  
 - OnErrorListener 包含编辑和合成过程中错误事件回调，状态码为负数 
