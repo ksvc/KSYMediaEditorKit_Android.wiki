@@ -9,4 +9,4 @@
 
 ### 一、[接口介绍](https://github.com/ksvc/KSYMediaEditorKit_Android/wiki/transition_interface)
 ### 二、[状态和错误回调](https://github.com/ksvc/KSYMediaEditorKit_Android/wiki/transition_info&error)
-### 二、[转场功能说明](https://github.com/ksvc/KSYMediaEditorKit_Android/wiki/transition_demo)
+### 二、[转场功能使用说明](https://github.com/ksvc/KSYMediaEditorKit_Android/wiki/transition_demo)
