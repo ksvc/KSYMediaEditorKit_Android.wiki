@@ -8,6 +8,7 @@ KSYEditKit类中提供以下两种回调接口
 |        名称    	 |       数值      |       含义      |     msgs      |
 |------------------|:----------:|-------------------|-------------------|
 |SHORTVIDEO_EDIT_PREPARED|1|编辑视频预览准备ok|N/A|  
+| SHORTVIDEO_EDIT_PREVIEW_PLAYER_INFO |6|预览播放状态信息|具体的播放信息|  
 
 1.3.x版本后提供预览视频本身播放相关消息状态码，同样使用OnInfoListener返回，info状态码定义来自[播放消息定义][https://github.com/ksvc/KSYMediaPlayer_Android/wiki/KsyMediaPlayerConstants]
 
