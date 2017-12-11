@@ -19,7 +19,7 @@
     compile 'com.ksyun.media:libksysv-armv7a:2.0.0'
     compile 'com.ksyun.media:libksysv-x86:2.0.0'
 ``` 
-- [KS3](https://docs.ksyun.com/read/latest/65/_book/sdk/android.html)上传相关SDK(可选，Demo中集成了KS3上传的相关功能，如果使用需要添加相关以来)  
+- [KS3](https://docs.ksyun.com/read/latest/65/_book/sdk/android.html)上传相关SDK(可选，Demo中集成了KS3上传的相关功能，如果使用需要添加相关依赖)  
 > 通过jcenter方式依赖ks3的关联jar    
 
 ``` gradle
