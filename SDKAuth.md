@@ -28,7 +28,7 @@ SDK鉴权包含两种类型：
 1. 在调用接口[checkAuth](https://ksvc.github.io/KSYMediaEditorKit_Android/docs/reference/com/ksyun/media/shortvideo/utils/AuthInfoManager.html#checkAuth())触发鉴权前，可以通过接口[addAuthResultListener](https://ksvc.github.io/KSYMediaEditorKit_Android/docs/reference/com/ksyun/media/shortvideo/utils/AuthInfoManager.html#addAuthResultListener(com.ksyun.media.shortvideo.utils.AuthInfoManager.CheckAuthResultListener))设置[AuthInfoManager.CheckAuthResultListener](https://ksvc.github.io/KSYMediaEditorKit_Android/docs/reference/com/ksyun/media/shortvideo/utils/AuthInfoManager.CheckAuthResultListener.html)鉴权回调  
 2. 在鉴权回调中通过接口[getAuthState](https://ksvc.github.io/KSYMediaEditorKit_Android/docs/reference/com/ksyun/media/shortvideo/utils/AuthInfoManager.html#getAuthState())来获取鉴权结果  
 
-#### 2 离线鉴权  
+### 2 离线鉴权  
 离线鉴权输入的token是一个常量字符串，在APP代码里面写死即可一直使用。
 
  [v0.8.2版本](https://github.com/ksvc/KSYMediaEditorKit_Android/releases/tag/v_0.8.2)后支持离线鉴权  
