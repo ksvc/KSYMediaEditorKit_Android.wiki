@@ -2,12 +2,12 @@
 使用[KSYMediaEditorKit][KSYMediaEditorKit]前，需要对SDK进去授权。授权未通过，会导致多段导入、合成等功能无效。 
 
 SDK鉴权包含两种类型：
-* 联网鉴权
+* ~~联网鉴权~~（2.0.0及以上版本已废弃）
 * 离线鉴权
 
 ### 一. 鉴权类型介绍
 
-### 1 联网授权
+### 1 ~~联网授权~~（2.0.0及以上版本已废弃）
 
 **联网鉴权的优点：**
 1. 快速，无需联系商务，自主注册开发者帐号即能获取到鉴权串计算依赖的信息；
@@ -35,6 +35,8 @@ SDK鉴权包含两种类型：
 *  [v0.8.2版本](https://github.com/ksvc/KSYMediaEditorKit_Android/releases/tag/v_0.8.2)~[v1.3.2版本](https://github.com/ksvc/KSYMediaEditorKit_Android/releases/tag/v1.3.2)为离线鉴权v1.0版本  
 *  [v1.4.2版本](https://github.com/ksvc/KSYMediaEditorKit_Android/releases/tag/v1.4.2)为离线鉴权v2.0版本  
 > 离线鉴权v1.0版本签发的token可以在离线鉴权v2.0版本上运行，反过来，离线鉴权v2.0签发的token不能在离线鉴权v1.0版本上运行  
+*  [v2.0.0版本](https://github.com/ksvc/KSYMediaEditorKit_Android/releases/tag/v2.0.0)为离线鉴权v2.1版本  
+> 离线鉴权v2.0以前的版本上在离线鉴权v2.1版本上不能使用，反过来，离线鉴权v2.1签发的token也不能在离线鉴权v2.0以前的版本上运行  
 
 **离线鉴权的优点：**
 1. 使用短视频SDK无需联网请求，短视频SDK功能不会出现不可用的情况；
@@ -69,7 +71,7 @@ SDK鉴权包含两种类型：
 ```
     public void checkAuth()
 ```
-4. 设置鉴权结果回调（联网鉴权异步使用）  
+4. ~~设置鉴权结果回调（联网鉴权异步使用）~~(v2.0.0版本中删除)  
 ```
     //添加鉴权结果回调
     public void addAuthResultListener(CheckAuthResultListener resultListener)
@@ -88,7 +90,7 @@ SDK鉴权包含两种类型：
 ```
 > App侧相关示例代码参考[ShortVideoActivity](https://github.com/ksvc/KSYMediaEditorKit_Android/blob/master/demo/app/src/main/java/com/ksyun/media/shortvideo/demo/ShortVideoActivity.java)
 
-### 三. 联网鉴权使用指南
+### 三. ~~联网鉴权使用指南~~(v2.0.0版本中删除)
 #### 3.1 成为开发者
 开发者使用[KSYMediaEditorKit][KSYMediaEditorKit]需要在金山云注册成为开发者，请在[金山云官网][ksyun]开通帐号，获取开发者角色的ak/sk信息。
 
