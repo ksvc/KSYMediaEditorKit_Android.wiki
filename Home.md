@@ -14,14 +14,13 @@
 
 以上，均可通过jcenter依赖：
 ``` gradle
-    compile 'com.ksyun.media:libksysv-java:1.5.3'
-    compile 'com.ksyun.media:libksysv-arm64:1.5.3'
-    compile 'com.ksyun.media:libksysv-armv7a:1.5.3'
-    compile 'com.ksyun.media:libksysv-x86:1.5.3'
+    compile 'com.ksyun.media:libksysv-java:2.0.0'
+    compile 'com.ksyun.media:libksysv-arm64:2.0.0'
+    compile 'com.ksyun.media:libksysv-armv7a:2.0.0'
+    compile 'com.ksyun.media:libksysv-x86:2.0.0'
 ``` 
-- [KS3](https://docs.ksyun.com/read/latest/65/_book/sdk/android.html)上传SDK(必须，可以不用ks3的功能，但是SDK内部集成了ks3的上传逻辑，所以必须依赖ks3关联jar)  
+- [KS3](https://docs.ksyun.com/read/latest/65/_book/sdk/android.html)上传相关SDK(可选，Demo中集成了KS3上传的相关功能，如果使用需要添加相关以来)  
 > 通过jcenter方式依赖ks3的关联jar    
-> volley及org.apache.http.Header依赖（同步获取ks3的token时使用） 
 
 ``` gradle
 dependencies {
