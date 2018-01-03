@@ -86,9 +86,12 @@ MediaInfo modelMedia = new MediaInfo(canvas1_path, 1.0f, 1.0f, 0, 0, 1.0f, 1.0f,
 ### 二、Demo 多画布方案说明   
 Demo中的multicanvasdemo展示了一种多画布合成方案。 
 关键类说明：   
-1 MultiCanvasRecordActivity 根据画布录制一段视频并进入编辑窗口，编辑合成结束后再次返回录制页面继续录制画布视频并同时展示之前合成好的画布，循环进行直到多有画布录制结束    
-2 MultiCanvasEditActivity 对从Record录制的视频通过KSYEditKit进行预览展示，同时可调整音量并添加美颜滤镜，编辑结束后触发视频合成并再次进入录制进行下一个画布的录制    
-3 CanvasViewBase 画布View的基类，可以传入任意画布布局layout，该类负责在录制页面或者编辑页面生成对应的画布View    
-4 MultiCanvasInfo  在Record和Edit中间传递的画布的UI信息，其中主要用于设定预览区域在模版的对应的位置    
 
-> 当前demo展示的是多次合成的方案，即每编辑一个视频后就将该视频和前一个视频进行合成压缩，此中方式的缺点是多次压缩后会导致视频失真，您可以在此基础上使用我们提供的接口类KSYMultiCanvasComposeKit开发更合理的方案，后续我们会持续对多画布的方案做优化，敬请期待 
+|类名|功能说明|
+|:----:|:------:|:-----:|
+| MultiCanvasRecordActivity |根据画布录制一段视频并进入编辑窗口，编辑合成结束后再次返回录制页面继续录制画布视频并同时展示之前合成好的画布，循环进行直到多有画布录制结束|
+| MultiCanvasEditActivity |对从Record录制的视频通过KSYEditKit进行预览展示，同时可调整音量并添加美颜滤镜，编辑结束后触发视频合成并再次进入录制进行下一个画布的录制 |   
+| CanvasViewBase |可以传入任意画布布局layout，该类负责在录制页面或者编辑页面生成对应的画布View |     
+| MultiCanvasInfo |在Record和Edit中间传递的画布的UI信息，其中主要用于设定预览区域在模版的对应的位置|   
+
+> 当前demo展示的是多次合成的方案，即每编辑一个视频后就将该视频和前一个视频进行合成压缩，此中方式的缺点是多次压缩后会导致视频失真（当前demo为了降低失真率，会在前几次合成时设置了1080p的分辨率，当前合成消耗时间也会相应增加），您可以在此基础上使用我们提供的接口类KSYMultiCanvasComposeKit开发更合理的方案，后续我们会持续对多画布的方案做优化，敬请期待 
