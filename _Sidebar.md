@@ -35,7 +35,8 @@
    * [[接口说明|https://github.com/ksvc/KSYMediaEditorKit_Android/wiki/transition_interface]]
    * [[状态和错误|https://github.com/ksvc/KSYMediaEditorKit_Android/wiki/transition_info&error]]
    * [[使用示例说明|https://github.com/ksvc/KSYMediaEditorKit_Android/wiki/transition_demo]]
-  
+* [[多画布|https://github.com/ksvc/KSYMediaEditorKit_Android/wiki/multiCanvas]]  
+
 ### 1.5 编辑
 * [[初始化参数配置|https://github.com/ksvc/KSYMediaEditorKit_Android/wiki/Edit_Confi_Params]]  
 * [[状态和错误回调|https://github.com/ksvc/KSYMediaEditorKit_Android/wiki/edit_error&info_listener]]  
