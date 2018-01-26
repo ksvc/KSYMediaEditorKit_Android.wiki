@@ -1,5 +1,6 @@
 ## 特效滤镜  
-SDK2.2.0版本新增特效滤镜功能，即可以将滤镜添加到编辑视频的某个时间段内，可将[内置滤镜](https://github.com/ksvc/KSYStreamer_Android/wiki/style_filter)和[美颜](https://github.com/ksvc/KSYStreamer_Android/wiki/Video_Filter_Inner)或者[自定义的滤镜](https://github.com/ksvc/KSYStreamer_Android/wiki/Video_Filter)或者[GPU滤镜](https://github.com/ksvc/KSYStreamer_Android/wiki/GPUImageFilter)以时间片段的方式添加到编辑的视频上。  
+SDK2.2.0版本新增特效滤镜功能，即可以将滤镜添加到编辑视频的某个时间段内  
+可将[内置滤镜](https://github.com/ksvc/KSYStreamer_Android/wiki/style_filter)和[美颜](https://github.com/ksvc/KSYStreamer_Android/wiki/Video_Filter_Inner)或者[自定义的滤镜](https://github.com/ksvc/KSYStreamer_Android/wiki/Video_Filter)或者[GPU滤镜](https://github.com/ksvc/KSYStreamer_Android/wiki/GPUImageFilter)以时间片段的方式添加到编辑的视频上。  
 此外，SDK新增了几种特效滤镜：[抖动](http://ksvc.github.io/KSYStreamer_Android/docs/reference/com/ksyun/media/streamer/filter/imgtex/ImgShakeZoomFilter.html)、[冲击波](http://ksvc.github.io/KSYStreamer_Android/docs/reference/com/ksyun/media/streamer/filter/imgtex/ImgShakeColorFilter.html)、[灵魂出窍](http://ksvc.github.io/KSYStreamer_Android/docs/reference/com/ksyun/media/streamer/filter/imgtex/ImgShakeShockWaveFilter.html)
   
 ### 接口说明  
