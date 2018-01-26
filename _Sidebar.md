@@ -51,6 +51,7 @@
 * [[水印|https://github.com/ksvc/KSYMediaEditorKit_Android/wiki/edit_watermark]]  
 * [[片头片尾|https://github.com/ksvc/KSYMediaEditorKit_Android/wiki/add_title_tail]]  
 * [[涂鸦|https://github.com/ksvc/KSYMediaEditorKit_Android/wiki/scrawl]]
+* [[特效滤镜|https://github.com/ksvc/KSYMediaEditorKit_Android/wiki/edit_effect_filter]]
 
 ### 1.6 合成
 * [[合成参数设置|https://github.com/ksvc/KSYMediaEditorKit_Android/wiki/compose]]
