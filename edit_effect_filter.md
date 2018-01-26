@@ -19,7 +19,9 @@ SDK2.2.0版本新增特效滤镜功能，即可以将滤镜添加到编辑视频
 |startTime|long|特效开始时间|
 |endTime|long|特效结束时间|
 
-#### 2. 增加特效滤镜[addTimerEffectFilter](https://ksvc.github.io/KSYMediaEditorKit_Android/docs/reference/com/ksyun/media/shortvideo/kit/KSYEditKit.html#addTimerEffectFilter(com.ksyun.media.shortvideo.timereffect.TimerEffectInfo))  
+#### 2. 增加特效滤镜
+[TimerEffectInfo](https://ksvc.github.io/KSYMediaEditorKit_Android/docs/reference/com/ksyun/media/shortvideo/kit/KSYEditKit.html#addTimerEffectFilter)
+
 通过该接口增加一个特效滤镜，接口返回特效的唯一标识  
 ```java
     /**
@@ -38,7 +40,7 @@ TimerEffectInfo effectInfo = new TimerEffectInfo(mEditKit.getEditPreviewCurrentP
                         mEditPreviewDuration, new TimerEffectFilter(filterBase));
 mEditKit.addTimerEffectFilter(effectInfo);
 ```  
-#### 3. 更新特效滤镜结束时间[updateTimerEffectEndTime](https://ksvc.github.io/KSYMediaEditorKit_Android/docs/reference/com/ksyun/media/shortvideo/kit/KSYEditKit.html#updateTimerEffectEndTime(int, long))  
+#### 3. 更新特效滤镜结束时间[updateTimerEffectEndTime](https://ksvc.github.io/KSYMediaEditorKit_Android/docs/reference/com/ksyun/media/shortvideo/kit/KSYEditKit.html)
 如果在添加特效时，并不能确定特效的结束时间，可通过该接口更新特效的结束时间  
 ```java
   /**
@@ -50,7 +52,7 @@ mEditKit.addTimerEffectFilter(effectInfo);
     public void updateTimerEffectEndTime(int id, long endTime) 
 ```  
 
-#### 2. 删除某一个特效滤镜  [removeTimerEffectFilter](https://ksvc.github.io/KSYMediaEditorKit_Android/docs/reference/com/ksyun/media/shortvideo/kit/KSYEditKit.html#removeTimerEffectFilter(int))  
+#### 4. 删除某一个特效滤镜  [removeTimerEffectFilter](https://ksvc.github.io/KSYMediaEditorKit_Android/docs/reference/com/ksyun/media/shortvideo/kit/KSYEditKit.html#removeTimerEffectFilter(int))  
 ```java
  /**
      * 移除特效滤镜
@@ -60,8 +62,7 @@ mEditKit.addTimerEffectFilter(effectInfo);
     public void removeTimerEffectFilter(int index) {
 ```  
 
-4. 删除所有特效滤镜   [removeAllTimeEffectFilter]
-https://ksvc.github.io/KSYMediaEditorKit_Android/docs/reference/com/ksyun/media/shortvideo/kit/KSYEditKit.html#removeAllTimeEffectFilter()  
+#### 5.删除所有特效滤镜[removeAllTimeEffectFilter](https://ksvc.github.io/KSYMediaEditorKit_Android/docs/reference/com/ksyun/media/shortvideo/kit/KSYEditKit.html#removeAllTimeEffectFilter())
 ```java
 //移除所有特效滤镜  
 public void removeAllTimeEffectFilter()
