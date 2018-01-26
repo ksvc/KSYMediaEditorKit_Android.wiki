@@ -5,7 +5,7 @@
 * [[SDK鉴权|https://github.com/ksvc/KSYMediaEditorKit_Android/wiki/SDKAuth]]
    * ~~SDK在线鉴权~~(v2.0版本后不再支持)
    * [[SDK离线鉴权|offlinesdkauth]]
-* [[音频编辑|https://github.com/ksvc/KSYMediaEditorKit_Android/wiki/audio_config]]
+* [[音频编辑(背景音/音量)|https://github.com/ksvc/KSYMediaEditorKit_Android/wiki/audio_config]]
 * [[滤镜(特效)|https://github.com/ksvc/KSYStreamer_Android/wiki/style_filter]]
 * [[美颜|https://github.com/ksvc/KSYStreamer_Android/wiki/Video_Filter_Inner]]
 * [[自定义滤镜|https://github.com/ksvc/KSYStreamer_Android/wiki/Video_Filter]]
