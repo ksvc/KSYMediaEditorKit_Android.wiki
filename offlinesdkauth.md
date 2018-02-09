@@ -10,9 +10,9 @@
     public void checkAuth()
 ```
 ### 2. 测试token
-以下token颁布了一个月有效期的token(当前有效期到2017.12.30)，可以用于功能评估。
+以下token颁布了一个月有效期的token(当前有效期到2018.1.30)，可以用于功能评估。
 ```
-gjratXxPSEOoqB5+iMYraj9VWs7N/Z2ak7rhvIAmEb+PD5kb/NF2b5GlT0XLnRfTjB90VrOWdAnkpCaPEEc2KMO0Sv0pzmOBkdVf5164RaVPPFaRjZyTgPrKC+KeebcbS+tbpuC2ub1MhjqjjC7xAy/+qvMviS8TmalJiYg/OZo=PrjZGIqFjrA3E/FWrm2tu6QgBBCTw5vYR36VxRKgWk6Wct3jFrzn6nU1XHcGxV5xuB7HpTQiiduLPUdve2gNgFN4ApcAx55as68DcdUXXiv+TGEeNwR0lmjFP0YtrqyJJ56Snc/Oc0E+2DN6H5dheb2LqIQ4dDHH/xnqbuyU1kI=
+UWgJJk4ma+B6rtMlc3X8n9Quiv/FAHbJRY28ywf2+jLmcndvQcT0qi+r+PBt3qygQx64JLBNBngDRTJw4uYdWp5uS6YnlSmgNBOTgqPp90qZ/oeHovqIQBuzWZLUMjpIvTGnGIHdmzgwu3+QblT1k93TD5Y8yciV1HdooswTf50=q3pHnLj0lGB/AXahpfMz3fEbsk07PGL5+CvMBO15SkfHF9juBc4X6cWJQUjlZVA1caGSYNUcFE6hwo0o2LTDFsh47U90ceR7ekz8fpx0ceN+BYlKIGdpqrckH+yGvDgyQb9TFcak/4/ahnrPdMweJMBtBiwGTC/bAimPgROsLP8=
 ```
 
 > 本token有效期很短，不能用于功能上线
