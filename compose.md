@@ -12,9 +12,8 @@
 * 设置目标文件路径  
 例如：/sdcard/ksy_sv_compose_test/compose.mp4 或 /sdcard/ksy_sv_compose_test/compose.gif
 
+### 关键帧间隔 
 * 设置关键帧间隔：[setIFrameInterval(float interval)]
-  
-* 设置视频码率：[setVideoKBitrate(int kbps)]或者[setVideoBitrate(int bps)]
 
 ### 视频码率  
 * 设置视频码率：[setVideoKBitrate(int kbps)]或者[setVideoBitrate(int bps)]
