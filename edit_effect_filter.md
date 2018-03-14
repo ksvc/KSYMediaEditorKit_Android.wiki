@@ -69,3 +69,15 @@ mEditKit.addTimerEffectFilter(effectInfo);
 //移除所有特效滤镜  
 public void removeAllTimeEffectFilter()
 ```     
+### 滤镜对应关系  
+
+|        名称    	 |       类      |     
+|:------------------:|:---------------:|
+|抖动|ImgShakeColorFilter|
+|灵魂出窍|ImgShakeZoomFilter|
+|冲击波|ImgShakeShockWaveFilter|
+|闪电|ImgBeautySpecialEffectsFilter(ImgBeautySpecialEffectsFilter.KSY_SPECIAL_EFFECT_LIGHTING)|
+|Black magic|GPUImageSobelEdgeDetection|
+|70s|ImgShake70sFilter|
+|幻觉|ImgShakeIllusionFilter|
+|X-Single|ImgShaderXSingleFilter|
