@@ -76,7 +76,7 @@ public void removeAllTimeEffectFilter()
 |抖动|ImgShakeColorFilter|
 |灵魂出窍|ImgShakeZoomFilter|
 |冲击波|ImgShakeShockWaveFilter|
-|闪电|ImgBeautySpecialEffectsFilter(ImgBeautySpecialEffectsFilter.KSY_SPECIAL_EFFECT_LIGHTING)|
+|闪电|ImgBeautySpecialEffectsFilter(KSY_SPECIAL_EFFECT_LIGHTING)|
 |Black magic|GPUImageSobelEdgeDetection|
 |70s|ImgShake70sFilter|
 |幻觉|ImgShakeIllusionFilter|
