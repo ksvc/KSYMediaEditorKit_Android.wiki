@@ -69,7 +69,7 @@ mEditKit.addTimerEffectFilter(effectInfo);
 //移除所有特效滤镜  
 public void removeAllTimeEffectFilter()
 ```     
-### 滤镜对应关系  
+### 特效滤镜对应关系  
 
 |        名称    	 |       类      |     
 |:------------------:|:---------------:|
