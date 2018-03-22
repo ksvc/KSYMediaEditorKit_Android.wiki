@@ -50,7 +50,7 @@ KSYRecordKit类的setXXX接口
 #### 2.4  <a name="jump_preview_resolution">预览分辨率</a>
 设置方法有以下两种：
 * 固定分辨率设置：[setPreviewResolution(int)](http://ksvc.github.io/KSYStreamer_Android/docs/reference/com/ksyun/media/streamer/kit/KSYStreamer.html#setPreviewResolution(int))  
-定义的分辨率指明了录制分辨率短边的长度，长边会根据录制设备屏幕比例计算(不包括navigation bar的高度)  
+定义的分辨率指明了录制分辨率短边的长度，长边会根据录制设置的预览View尺寸比例计算(不包括navigation bar的高度)  
 此种方式支持以下四种type
 
 |        type   | 
@@ -70,7 +70,7 @@ KSYRecordKit类的setXXX接口
 #### 2.5  <a name="jump_record_resolution">录制分辨率</a>
 支持以下两种方式设置：  
 * 固定分辨率设置：[setTargetResolution(int)](http://ksvc.github.io/KSYStreamer_Android/docs/reference/com/ksyun/media/streamer/kit/KSYStreamer.html#setTargetResolution(int))  
-定义的分辨率指明了录制分辨率短边的长度，长边会根据录制设备屏幕比例计算(不包括navigation bar的高度)  
+定义的分辨率指明了录制分辨率短边的长度，长边会根据录制设置的预览View尺寸比例计算(不包括navigation bar的高度)  
 此种方式支持以下四种type
 
 |        type   | 
