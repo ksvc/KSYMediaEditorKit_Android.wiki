@@ -1,6 +1,7 @@
 ## 短视频画布裁剪功能说明  
 SDK提供以下接口来完成视频裁剪的相关功能：
 1. KSYEditKit#setScalingMode(int):裁剪模式选择（KSYEditKit#SCALING_MODE_BEST_FIT、KSYEditKit#SCALING_MODE_CROP、KSYEditKit#SCALING_MODE_FULL_FILL(默认)）  
+> SCALING_MODE_FULL_FILL 为默认模式，默认会按照原始视频比例来计算分辨率
 2. KSYEditKit#setScaleType(int type):画布比例选择(KSYEditKit#SCALE_TYPE_9_16（默认）、KSYEditKit#SCALE_TYPE_3_4、 KSYEditKit#SCALE_TYPE_1_1)  
 3. KSYEditKit#setPreviewCrop(float left, float top, float w, float h)：SCALING_MODE_CROP模式时设置画布裁剪范围  
 4. KSYEditKit#getPreviewCropRect()：SCALING_MODE_CROP模式时获取画布裁剪信息  
