@@ -17,5 +17,5 @@ public void setTitleUrl(String titleUrl)
   * 设置片尾视频路径
   * @param titleUrl 片尾视频路径
   */
-public void setTitleUrl(String titleUrl)
+public void setTailUrl(String tailUrl)
 ```  
